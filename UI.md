@@ -1,0 +1,1 @@
+A Django project responsible for interacting with users and the database. Exposes an API which [games](game) and [the creator](game-creator) connect to.
