@@ -11,3 +11,5 @@ Once per turn it will:
 * Inform all workers of the current game state and gets their actions.
 * Perform conflict resolution on these actions and then apply them.
 * Update the world with any other changes (eg move score squares).
+
+Files for the game are stored in `aimmo-game`.
