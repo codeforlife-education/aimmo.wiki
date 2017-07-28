@@ -33,6 +33,7 @@ Kubectl cheat sheet:
 ***
 
 Some kubectl useful commands:
+* see pods: `> kubectl get pods`
 * see configuration: `> kubectl config view`
 * ssh into pod's container: `> kubectl exec -it <pod-name> -- /bin/bash`
 * see pod's log: `> kubectl logs <pod-name>`
