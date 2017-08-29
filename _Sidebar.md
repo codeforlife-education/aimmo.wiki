@@ -4,10 +4,15 @@
 **Overview**
 * Game Creator
 * [Game](Game)
-  * [Flusk Microservice](flusk-microservice)
-  * [Worker Manager](worker-manager)
-  * [Turn Manager](turn-manager)
-  * [World State](world-state)
+  * Communication 
+     * [World State](world-state)
+     * [Flusk Microservice](flusk-microservice)
+  * Daemons
+     * [Worker Manager](worker-manager)
+     * [Turn Manager](turn-manager)
+  * Internals 
+     * [World Map](world-map)
+     * [Game Objects](game-objects)
 * Workers
 * Django
   * [UI](UI) - old
