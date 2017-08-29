@@ -1,10 +1,16 @@
-Useful tutorials on Kubernetes and Containers:
-- [Containers and Cloud general information ](https://www.youtube.com/channel/UCdkGV51Nu0unDNT58bHt9bg)
+Useful links on Kubernetes, Docker and Containers in general:
+- [Containers and Cloud general information](https://www.youtube.com/watch?v=EnJ7qX9fkcU&list=PL7bmigfV0EqTCJP9O1xtnxwdjxo4CztA-)
+- [Docker Overview](https://docs.docker.com/get-started/)
 - [Kubernetes Overview](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
 - [Pods](https://kubernetes.io/docs/concepts/workloads/pods/pod-overview/)
 - [Replication Controllers](https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/)
 - [Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/)
 
+Reverse Proxies
+- [Serivices](https://kubernetes.io/docs/concepts/services-networking/service/)
+- [Nginx](https://www.nginx.com/resources/admin-guide/reverse-proxy/)
+- [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+- [Detailed networking](https://www.youtube.com/watch?v=SQ-ZF5oHm6w&list=PL7bmigfV0EqQiYdh9z_NSPrhwAww9siwg)
 
 Install GCloud SDK:
 
