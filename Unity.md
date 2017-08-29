@@ -10,7 +10,7 @@ The [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity) de
 
 The template should reference the right locations for the deployed files as below:
 
-`
+```
 <script type='text/javascript'>
 var Module = {
   TOTAL_MEMORY: 1000000000,
@@ -25,17 +25,16 @@ var Module = {
   dynamicLibraries: ["/static/unity/Development/Build.js"],
 };
 </script>
-<script src="/static/unity/Development/UnityLoader.js"></script>
-
-`
+<script src="/static/unity/Development/UnityLoader.js"></script> // the loader script should be include after the Web Assembly module declaration
+```
 
 We need to supply the client with relevant paths for the **Game** and the identity of the current player. This variables should be retrieved using the Django template engine: 
 
-`
+```
 var GAME_URL_BASE = "{{ game_url_base }}";
 var GAME_URL_PATH = "{{ game_url_path }}";
 var VIEW_OWNER_ID = "{{ view_owener_id }}";
-`
+```
 
 Finally, to communicate from Unity(WebGL deployment) to Javascript, we can reference Javascript functions from Unity. An example of such reference function is SendConnectAll, which is called from the called from WorldControlls class from [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity). 
 
@@ -43,7 +42,7 @@ To communicate from Javascript to Unity, we use the function **SendMessage**. An
 1. Unity to JS referencing Javacript functions from Unity
 2. JS to Unity using SendMessage
 
-`
+```
 function SendAllConnect() {
   console.log("Sending Messages.");
   SendMessage("World Manager", "SetGameURL", host);
@@ -51,16 +50,16 @@ function SendAllConnect() {
   SendMessage("World Manager", "SetUserId", parseInt(user_id))
   SendMessage("World Manager", "EstablishConnection");
 }
-`
+```
 
 An example of referencing JS functions from Unity is:
 
-`
+```
 if (Application.platform == RuntimePlatform.WebGLPlayer) 
 {
     Application.ExternalCall("SendAllConnect");
 }
-`
+```
 
 A working client can be found [here](https://github.com/ocadotechnology/aimmo/blob/9c04586992b4c618426676aafcbf02b0737b4035/players/templates/players/unity.html).
 
