@@ -4,9 +4,9 @@
 **Overview**
 * Game Creator
 * [Game](Game)
-  * Communication 
-     * [World State](world-state)
+  * Communication      
      * [Flusk Microservice](flusk-microservice)
+     * [World State](world-state)
   * Daemons
      * [Worker Manager](worker-manager)
      * [Turn Manager](turn-manager)
