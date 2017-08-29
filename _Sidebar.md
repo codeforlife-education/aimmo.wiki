@@ -16,7 +16,7 @@
      * [Game Objects](game-objects)
   * Map generation
      * [Generators](Generator)
-     * [Levels (back-end and Unity)](Levels)
+     * [Levels (txt, json)](Levels)
 * Workers
 * Django
   * [UI](UI) - old
