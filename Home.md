@@ -1,7 +1,7 @@
 # Components
 AI:MMO consists of five main components, separated into their own directories. The UI runs in Google App Engine, the others run in Google Container Engine as separate Docker containers under [Kubernetes](http://kubernetes.io/).
 
-* [The UI](ui) (`players` directory): a Django app used for the front-end and database interaction (one globally).
+* [The UI](ui) (`players` directory): a Django app used for the front-end and database interaction (one globally). The UI is in the process of being transitioned to [Unity](Unity).
 * [Games](game): holds and updates the game state (one per game).
 * [The Game Creator](game-creator): responsible for creating games (one globally).
 * [Workers](game-worker): containers the code for an avatar which is given a game state and returns the avatar's action for that turn.
