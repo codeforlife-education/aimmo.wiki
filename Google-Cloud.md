@@ -8,7 +8,7 @@ Useful links on Kubernetes, Docker and Containers in general:
 - [Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/)
 
 Reverse Proxies
-- [Serivices](https://kubernetes.io/docs/concepts/services-networking/service/)
+- [Services](https://kubernetes.io/docs/concepts/services-networking/service/)
 - [Nginx](https://www.nginx.com/resources/admin-guide/reverse-proxy/)
 - [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 - [Detailed networking](https://www.youtube.com/watch?v=SQ-ZF5oHm6w&list=PL7bmigfV0EqQiYdh9z_NSPrhwAww9siwg)
