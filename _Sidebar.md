@@ -7,6 +7,7 @@
   * Communication      
      * [Flusk Microservice](flusk-microservice)
      * [World State](world-state)
+     * [Avatar View](avatar-view)
   * Daemons
      * [Worker Manager](worker-manager)
      * [Turn Manager](turn-manager)
