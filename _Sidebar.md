@@ -4,6 +4,8 @@
 **Overview**
 * Game Creator
 * [Game](Game)
+  * [Flusk Microservice](flusk-microservice)
+  * [World State](world-state)
 * Workers
 * Django
   * [UI](UI)
