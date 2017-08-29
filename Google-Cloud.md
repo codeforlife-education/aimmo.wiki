@@ -12,6 +12,11 @@ Reverse Proxies
 - [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
 - [Detailed networking](https://www.youtube.com/watch?v=SQ-ZF5oHm6w&list=PL7bmigfV0EqQiYdh9z_NSPrhwAww9siwg)
 
+Cheat sheets:
+- [Kubernetes Cheat Sheet](https://kubernetes.io/docs/user-guide/kubectl-cheatsheet/)
+- [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
+- [Dockerfile reference](https://docs.docker.com/engine/reference/builder/#cmd)
+
 ***
 
 Install GCloud SDK:
