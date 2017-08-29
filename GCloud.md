@@ -1,3 +1,11 @@
+Useful tutorials on Kubernetes and Containers:
+- [Containers and Cloud general information ](https://www.youtube.com/channel/UCdkGV51Nu0unDNT58bHt9bg)
+- [Kubernetes Overview](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
+- [Pods](https://kubernetes.io/docs/concepts/workloads/pods/pod-overview/)
+- [Replication Controllers](https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/)
+- [Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/)
+
+
 Install GCloud SDK:
 
 `> export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"`
