@@ -1,4 +1,4 @@
-[Main Page](Main)
+[Main Page](Home)
 
 ***
 **Overview**
