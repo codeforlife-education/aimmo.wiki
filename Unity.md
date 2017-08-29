@@ -10,7 +10,7 @@ The [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity) de
 
 The template should reference the right locations for the deployed files as below:
 
-```javscript
+```html
 <script type='text/javascript'>
 var Module = {
   TOTAL_MEMORY: 1000000000,
