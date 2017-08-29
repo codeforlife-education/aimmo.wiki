@@ -9,4 +9,4 @@ The communication protocol looks something like this:
  > server: broadcast world-update for each state
  > client: filter my updates(i.e. only the ones for my id)
 ```
-The communication between the 2 sides is carried through the JSON format. The API is detailed inside the WorldState class from the file _simulation/world_state.py_. A short description of the World State class can be found [here](not yet). 
+The communication between the 2 sides is carried through the JSON format. The API is detailed inside the WorldState class from the file _simulation/world_state.py_. A short description of the World State class can be found [here](world-state). 
