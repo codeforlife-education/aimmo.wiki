@@ -71,3 +71,16 @@ url(r'^watch/(?P<id>[0-9]+)/(?P<resource>.[0-9A-Za-z/.]+)$',
 ### Deployment and Miscellaneous
 
 More information on deployment can be found inside the [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity). The only CI platform we use in **aimmo-unity** is Travis. We store the final deployment inside Google Cloud Storage. The Package deployed should be compressed as the compressed size is around 10 times smaller. The build and download scripts are inside the Scripts folder.
+
+### Useful links
+
+Socket.IO:
+* [Python Socket.IO Flusk Server](https://flask-socketio.readthedocs.io/en/latest/)
+* [Javascript Socket.IO Client](https://github.com/socketio/socket.io-client)
+* [WebSockets Protocol](https://tools.ietf.org/html/rfc6455)
+
+WebGL Unity Deployment:
+* [Web GL Manual Build](https://docs.unity3d.com/Manual/webgl-building.html)
+* [Build Pipeline API](https://docs.unity3d.com/ScriptReference/BuildPipeline.html)
+* [Web GL Linux CLI Build](https://github.com/ocadotechnology/aimmo-unity/blob/5c0110adf0b40b49df63041dba545947f4336c04/UnityProject/Assets/Editor/WebGLBuilder.cs)
+* [Web Assembly](http://webassembly.org/)
