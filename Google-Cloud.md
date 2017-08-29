@@ -50,11 +50,6 @@ To see the Kubernates dashboard at:
 
 ***
 
-Kubectl cheat sheet:
- https://kubernetes.io/docs/user-guide/kubectl-cheatsheet/
-
-***
-
 Some kubectl useful commands:
 * see pods: `> kubectl get pods`
 * see configuration: `> kubectl config view`
