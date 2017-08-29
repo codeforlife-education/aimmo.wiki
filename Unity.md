@@ -25,7 +25,7 @@ var Module = {
   dynamicLibraries: ["/static/unity/Development/Build.js"],
 };
 </script>
-<script src="/static/unity/Development/UnityLoader.js"></script> // the loader script should be include after the Web Assembly module declaration
+<script src="/static/unity/Development/UnityLoader.js"></script> <!-- the loader script should be include after the Web Assembly module declaration -->
 ```
 
 We need to supply the client with relevant paths for the **Game** and the identity of the current player. This variables should be retrieved using the Django template engine: 
