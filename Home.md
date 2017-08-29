@@ -9,6 +9,5 @@ AI:MMO consists of five main components, separated into their own directories. T
 
 # Terminology
 * Avatar: a user's in-game representation. A user can have up to one per game.
-* _TODO: Game_
 * Level: a game which is created (semi-)deterministically with a set goal. Intended to be used as part of the tutorial/teaching.
 * User: a single person with an account.
