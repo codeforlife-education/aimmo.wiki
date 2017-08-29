@@ -13,18 +13,8 @@ Rather than sending the whole state of the world each time, we only send updates
 A typical initial state sent by the server may look like:
 
 ```
-[
-   "world-update",
    {
       "map_features":{
-         "pickup":{
-            "create":[
-
-            ],
-            "delete":[
-
-            ]
-         },
          "obstacle":{
             "create":[
                {
@@ -53,12 +43,7 @@ A typical initial state sent by the server may look like:
             "delete":[
             ]
          },
-         "score_point":{
-            "create":[
-            ],
-            "delete":[
-            ]
-         }
+         [...]
       },
       "players":{
          "create":[
@@ -76,7 +61,45 @@ A typical initial state sent by the server may look like:
          ]
       }
    }
-]
 ``` 
 
-Each avatar has its own personalized view of the world, this feature being implemented in pull request...
+A typical update, on the other hand, should be much more lightweight, and have most of the data in the update part:
+
+```
+   {
+      "map_features":{
+         "pickup":{
+            "create":[
+            ],
+            "delete":[
+            ]
+         },
+         "obstacle":{
+            "create":[
+
+            ],
+            "delete":[
+
+            ]
+         },
+         [...]
+      },
+      "players":{
+         "create":[
+         ],
+         "update":[
+            {
+               "y":-1,
+               "x":-4,
+               "score":0,
+               "health":5,
+               "id":1
+            }
+         ],
+         "delete":[
+         ]
+      }
+   }
+```
+
+Each avatar has its own personalized view of the world, this feature being implemented in [pull request 223](https://github.com/ocadotechnology/aimmo/pull/223). This feature is crucial for the Unity client in big worlds as the view of each avatar will be always small enough to put very few pressure on obeject rendering.
