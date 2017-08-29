@@ -5,6 +5,7 @@
 * Game Creator
 * [Game](Game)
   * [Flusk Microservice](flusk-microservice)
+  * [Worker Manager](worker-manager)
   * [World State](world-state)
 * Workers
 * Django
