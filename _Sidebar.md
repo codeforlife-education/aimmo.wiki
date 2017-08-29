@@ -2,14 +2,14 @@
 
 ***
 **Overview**
-> Game Creator
-> [Game](Game)
-> Django
+* Game Creator
+* [Game](Game)
+* Django
   * [UI](UI)
   * [Unity](Unity)
 
 ***
 **Info**
-> [Google Cloud](Google-Cloud)
+* [Google Cloud](Google-Cloud)
 
 ***
