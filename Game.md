@@ -1,3 +1,9 @@
+### On Short
+
+* Maintains game state
+* Simulates environment events
+* Runs player actions
+
 ### General Overview 
 
 Each game has its own instance of a game container. The game container is responsible for maintaining the game state, the worker avatars for the game, fetching the actions from each worker, and applying the worker.
@@ -16,4 +22,6 @@ Once per turn it will:
 
 Files for the game are stored in `aimmo-game`.
 
-### Iternal details
+### Iternal architecture
+
+
