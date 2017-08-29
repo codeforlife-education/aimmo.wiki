@@ -63,4 +63,11 @@ if (Application.platform == RuntimePlatform.WebGLPlayer)
 
 A working client can be found [here](https://github.com/ocadotechnology/aimmo/blob/9c04586992b4c618426676aafcbf02b0737b4035/players/templates/players/unity.html).
 
+Another frequent problem that we encountered is that the Module loader is not aware of the fact that it is running at a different location, so it might request static resources from the wrong folder. A workaround is redirecting the requests from the urls.py:
+```python
+url(r'^watch/(?P<id>[0-9]+)/(?P<resource>.[0-9A-Za-z/.]+)$',
+    RedirectView.as_view(url='/static/unity/%(resource)s', permanent=False)),
+```
 ### Deployment and Miscellaneous
+
+More information on deployment can be found inside the [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity). The only CI platform we use in **aimmo-unity** is Travis. We store the final deployment inside Google Cloud Storage. The Package deployed should be compressed as the compressed size is around 10 times smaller. The build and download scripts are inside the Scripts folder.
