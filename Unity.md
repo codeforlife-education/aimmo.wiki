@@ -4,13 +4,13 @@ The Unity Client supported talks to the **Game** component directly using [WebSo
 
 We use [specialized plugin](https://github.com/ocadotechnology/aimmo-unity/tree/master/UnityProject/Assets/Scripts/Plugins/UnitySocketIO) in the [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity).
 
-### Integration with Django
+### Integration with Django and Javascript
 
 The [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity) deploys to WebGL. The Djnago server servers the deployed Unity client, but the communication script has to tweaked to reference a [socket.io](https://socket.io/) Javascipt implementation as the Unity build does not reference all the dependencies. 
 
 The template should reference the right locations for the deployed files as below:
 
-```
+```javscript
 <script type='text/javascript'>
 var Module = {
   TOTAL_MEMORY: 1000000000,
@@ -30,7 +30,7 @@ var Module = {
 
 We need to supply the client with relevant paths for the **Game** and the identity of the current player. This variables should be retrieved using the Django template engine: 
 
-```
+```javascript
 var GAME_URL_BASE = "{{ game_url_base }}";
 var GAME_URL_PATH = "{{ game_url_path }}";
 var VIEW_OWNER_ID = "{{ view_owener_id }}";
@@ -42,7 +42,7 @@ To communicate from Javascript to Unity, we use the function **SendMessage**. An
 1. Unity to JS referencing Javacript functions from Unity
 2. JS to Unity using SendMessage
 
-```
+```javascript
 function SendAllConnect() {
   console.log("Sending Messages.");
   SendMessage("World Manager", "SetGameURL", host);
@@ -54,7 +54,7 @@ function SendAllConnect() {
 
 An example of referencing JS functions from Unity is:
 
-```
+```C#
 if (Application.platform == RuntimePlatform.WebGLPlayer) 
 {
     Application.ExternalCall("SendAllConnect");
