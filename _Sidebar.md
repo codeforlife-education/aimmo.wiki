@@ -15,8 +15,10 @@
      * [World Map](world-map)
      * [Game Objects](game-objects)
   * Map generation
-     * [Generators](Generator)
+     * [Generators](generator)
      * [Levels (txt, json)](Levels)
+  * Misc
+     * [State Provider](state-provider)
 * Workers
 * Django
   * [UI](UI) - old
