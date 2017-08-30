@@ -16,9 +16,12 @@ The avatar wrapper represents the application's view of a character, together wi
 The main functionality is:
 * decide action - fetches an action from the worker and updates the current action to be executed
 * clear action
+* update effects - apply effects that come from getting a pickup 
 * add event - attaches an event to the event setting -- _not yet used_
 
-There is also some functionality not fully used/implemented:
+Deciding an action is done by making a GET request to the [Game API](game-api) and processing the received JSON. If an error occurs during the process, a wait action is emitted. 
+
+_There is also some functionality not fully used/implemented:_
 * die - dies and respawns at new location
 * damage - take damage
 
