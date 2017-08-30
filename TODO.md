@@ -3,6 +3,7 @@
 - workers
 - game creator
 - kubernetes 
+   - proxy
 - raphael js
 - world state
 - fog of war
