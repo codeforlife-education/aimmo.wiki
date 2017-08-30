@@ -12,4 +12,4 @@ The alternatives for pooling each avatar for its decisions are:
 
 Using one or the other turn manager impacts the game-play. For a sequential turn manager you are sure that your action is going the be applied if it is correct in accordance with the world you see(as a worker). For a concurrent turn manager, as multiple players might intend to go(or, more generally, apply an action) to a single cell, the game becomes more complex from the user point of view.
 
-The avatars are asked for their decisions by calling the [Game API](game-api). The environment is updated by calling [World Maps's methods](world-map). For more insight on how different simulation objects work take a look at [Game Objects wiki](Game-objects).
+The avatars are asked for their decisions by calling the [Game API](game-api). The environment is updated by calling [World Maps's methods](world-map) through the [State Provider's interface](state-provider). For more insight on how different simulation objects work take a look at [Game Objects wiki](Game-objects).
