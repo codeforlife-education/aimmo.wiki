@@ -38,4 +38,11 @@ The JSON level generators generates a map in stages, receiving a **JSON input ma
 
 To register a level extend this class, this class is extended. All the levels described in the .txt and .json formats found in the levels folder are automatically imported. 
 
+### Level Formats 
+
+#### Back-end levels (in folders _maps_ and _models_)
+
+#### Unity levels (in folder _json_)
+
+### Level Exposure to the map generator
 
