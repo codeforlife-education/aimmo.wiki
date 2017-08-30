@@ -1,3 +1,5 @@
+Each type of object has its detailed Wiki.
+
 #### [Avatars](avatar-wrapper)
 
 The avatar is an interface between the worker and the managers in the simulation. It also provides a nice abstraction for what the simulation perceives as a 'user'. The avatar related functionality is grouped inside the avatar folder.
