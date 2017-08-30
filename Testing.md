@@ -1,5 +1,3 @@
-### Unit tests
-
 ### Integration tests
 
 _The integration tests are in review, [pull request #222](https://github.com/ocadotechnology/aimmo/pull/222),_
@@ -67,3 +65,5 @@ setup(
 Killing the local services can be done by killing the process tree that spawns the Django service from the top to the bottom. We need to kill the tree of processes in this order as some components might spawn other components. (e.g. game-creator or game)
 
 ### Coverage
+
+For the moment we do not count the coverage over the tests. This gives a closer to reality coverage, but it does not check if all the tests run.
