@@ -26,4 +26,16 @@ The BaseGenerator has the following template:
 Generates a centered empty map by the width and height.
 Can also generate an empty map by given corners.
 
+#### JSONLevelGenerator
+
+The JSON level generators generates a map in stages, receiving a **JSON input map** and a list of **decoders** that can modify the exposed map to the internal game classes. A complete reference of how the internals work can be found in [World Map](world-map) and [Game Objects](game-objects) wikis.
+
+**Workflow:**
+* setup the metadata: map dimensions, etc.
+* register the JSON that represents the map
+* register the decoders that transform the JSONs into WorldMap objects
+* decode the map applying the decoder to each of the JSONs
+
+To register a level extend this class, this class is extended. All the levels described in the .txt and .json formats found in the levels folder are automatically imported. 
+
 
