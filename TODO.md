@@ -1,7 +1,7 @@
 - update old wiki files(?)
 - workers (2)
 - game creator (1)
-- kubernetes (3)
+- kubernetes + minikube.py (3)
 - raphael js (1)
 - fog of war (2)
 - testing (2)
