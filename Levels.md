@@ -2,7 +2,7 @@ _This part of the code has not yet been merged, but is fully supported by the AI
 
 ### Extensible Level Generation Architecture
 
-The intention of the level generation is to be as separate as possible from the rest of the AI:MMO implementation. The reason behind is that level requirements might change a lot on the way, so we want a as loosely as possible coupled module as part of the game logic.
+The intention of the level generation is to be as separate as possible from the rest of the AI:MMO implementation. The reason behind is that level requirements might change a lot on the way, so we want a module coupled as loosely as possible as part of the game logic.
 
 #### Base Generator
 
