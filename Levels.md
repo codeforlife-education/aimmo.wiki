@@ -1,12 +1,14 @@
 _This part of the code has not yet been merged, but is fully supported by the AIMMO Unity project. The relevant pull requests are(in order) [#220](https://github.com/ocadotechnology/aimmo/pull/220) and [#224](https://github.com/ocadotechnology/aimmo/pull/224)._
 
-#### Extensible Level Generation Architecture
+### Extensible Level Generation Architecture
 
 The intention of the level generation is to be as separate as possible from the rest of the AI:MMO implementation. The reason behind is that level requirements might change a lot on the way, so we want a as loosely as possible coupled module as part of the game logic.
 
-The main class that gets exposed to the Django application is the JSONLevelGenerator, which implements the interface exposed by the BaseLevelGenerator. 
+#### Base Generator
 
-The BaseLevelGenerator has the following template:
+The main class that gets exposed to the Django application is the JSONLevelGenerator, which implements the interface exposed by the BaseGenerator. 
+
+The BaseGenerator has the following template:
 * contructor(setting)
     * a set of basic settings that the map uses at generation
     * see DEFAULT_LEVEL_SETTINGS in simulation.world_map
@@ -19,3 +21,9 @@ The BaseLevelGenerator has the following template:
     * the turn manager runs the action for each avatar, then runs check_complete afterwards
 * get_map (@abstract)
     * returns the generated map
+
+#### EmptyMapGenerator
+Generates a centered empty map by the width and height.
+Can also generate an empty map by given corners.
+
+
