@@ -52,3 +52,16 @@ The Nginx configurations works as follows:
 - each game is exposed to the internal network through Kube services, each having the host name `http://game-<game-id>.default.svc.cluster.local` in the specific routing tables
 - when a request arrives at the `/game/<id>` resource the proxy pass to arrive at the correct pod is received
 - the rest of the configuration requests upgrade in order to use the WebSockets protocol(which we use with the Socket.IO API)
+
+We have a simple Ingress configuration that sends all the requests to the Nginx reverse proxy. The reverse proxy is exposed to the external network. Our configuration is identical to the single back-end on in the Ingress documentation for Kubernetes.
+
+```
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: aimmo-ingress
+spec:
+  backend:
+    serviceName: aimmo-reverse-proxy
+    servicePort: 80
+```
