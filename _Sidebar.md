@@ -14,8 +14,8 @@
   * Internals 
      * [World Map](world-map)
      * [Game Objects](game-objects)
-        * [Avatar](avatar-wrapper)
-        * [Action](action)
+        * [Avatar](avatar)
+        * [Action](actions)
         * [Pickups](pickups)
   * Map generation
      * [Generators](generators)
