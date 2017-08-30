@@ -1,1 +1,5 @@
-Game objects wiki...
+### Avatars
+
+### Actions
+
+### Pickups and Effects
