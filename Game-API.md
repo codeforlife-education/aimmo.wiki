@@ -28,3 +28,27 @@ An example of resource access from JS is:
 
 #### Nginx reverse proxy
 
+We use a Nginx proxy behind an Ingress which allows web browsers to connect to games to receive the game state. More info can be found at the links [here](google-cloud).
+
+```
+http {
+    resolver 10.0.0.10;
+    server {
+        listen 80;
+        location ~^/game/([0-9]+)/? {
+            proxy_pass "http://game-$1.default.svc.cluster.local";
+            proxy_http_version 1.1;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "Upgrade";
+        }
+    }
+}
+
+events {
+}
+```
+
+The Nginx configurations works as follows:
+- each game is exposed to the internal network through Kube services, each having the host name `http://game-<game-id>.default.svc.cluster.local` in the specific routing tables
+- when a request arrives at the `/game/<id>` resource the proxy pass to arrive at the correct pod is received
+- the rest of the configuration requests upgrade in order to use the WebSockets protocol(which we use with the Socket.IO API)
