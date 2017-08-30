@@ -21,7 +21,7 @@ The main functionality is:
 
 Deciding an action is done by making a GET request to the [Game API](game-api) and processing the received JSON. If an error occurs during the process, a wait action is emitted. 
 
-_There is also some functionality not fully used/implemented:_
+_This functionality may not be fully implemented:_
 * die - dies and respawns at new location
 * damage - take damage
 
@@ -62,5 +62,12 @@ The current types of actions as:
     * overrides the processing of the action
        * the action is chained in the action list of a cell 
        * see [World Map](world-map) and [Turn Manager](turn-manager) for details
+* AttackAction
+     * is_legal
+        * attacking is legal is the avatar is attackable
+     * attack  
+         * attaches the event to the attacker avatar
+         * attaches the event to the attacked avatar
+         * if the attacked avatar dies it is respawned
 
 ### Pickups and Effects
