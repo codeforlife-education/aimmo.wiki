@@ -99,9 +99,9 @@ A **transform** is an instance of a class that can be called inside a model. A f
 
 The **parser** gets a level formatted as a 2D grid from numbers and transforms each number into a json representing that particular object.
 
-A *map* is a *.txt file composed out of numbers. Each numbers represent a cell in the grid that will be eventually generated.
+A **map** is a *.txt file composed out of numbers. Each numbers represent a cell in the grid that will be eventually generated.
 
-A *model* is an array of jsons. Each json has an associated code. By that associated code, the numbers in the *map* get translated into an json. To see how the final exported version of a map looks like, run `levels.py`.
+A **model** is an array of jsons. Each json has an associated code. By that associated code, the numbers in the **map** get translated into an json. To see how the final exported version of a map looks like, run `levels.py`.
 
 ##### The parser structure
 * parse_model
