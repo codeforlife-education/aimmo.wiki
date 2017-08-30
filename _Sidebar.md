@@ -14,6 +14,9 @@
   * Internals 
      * [World Map](world-map)
      * [Game Objects](game-objects)
+        * [Avatar](avatar-wrapper)
+        * [Action](action)
+        * [Pickups](pickups)
   * Map generation
      * [Generators](generator)
      * [Levels (txt, json)](Levels)
