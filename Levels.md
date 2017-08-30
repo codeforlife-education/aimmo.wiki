@@ -196,4 +196,15 @@ for cur_level in xrange(1, len(LEVELS) + 1):
 setattr(current_module, gen_class.__name__, gen_class)
 ```
 
+The Django application asks for a Level generator through the API. The Flusk Microservice then choses the correct **Generator class** as follows:
+
+```
+     api_url = os.environ['GAME_API_URL']
+    if hasattr(custom_map, settings['GENERATOR']):
+        # our level generators are inside the custom_map module
+        generator = getattr(custom_map, settings['GENERATOR'])(settings)
+    else:
+        generator = getattr(map_generator, settings['GENERATOR'])(settings)
+```
+
 ### Translating JSON to internal objects
