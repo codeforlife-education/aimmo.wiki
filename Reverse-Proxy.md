@@ -1,7 +1,7 @@
 
 #### Nginx reverse proxy
 
-We use a Nginx proxy behind an Ingress which allows web browsers to connect to games to receive the game state. More info can be found at the links [here](links). The reverse proxy provides a way to securely access the [Flusk service](flusk-microservice) described in out [Game pod](game).
+We use a Nginx proxy behind an Ingress which allows web browsers to connect to games to receive the game state. More info can be found at the links [here](links). The reverse proxy provides a way to securely access the [Flask service](flusk-microservice) described in out [Game pod](game).
 
 ```
 http {
