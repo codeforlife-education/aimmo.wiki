@@ -5,7 +5,7 @@ The avatar is an interface between the worker and the managers in the simulation
 The avatar functionality is separated in several classes:
 * avatar wrapper - the central avatar functionality, including the communication with the worker and the simulation properties such as health, score and so on
 * [avatar view](avatar-view) - a personalized view of the worlds for each avatar
-* avatar appearance - fields used only by the [Raphael JS](rphael-js) client 
+* avatar appearance - fields used only by the [Raphael JS](raphael-js) client 
 * the avatar manager - a structure that keeps a list of avatars. It is used by the [Turn Manager](turn-manager) to update the environment. 
 * [fog of war](fog-of-war) 
 
