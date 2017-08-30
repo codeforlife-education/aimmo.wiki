@@ -7,3 +7,5 @@
 - world state
 - fog of war
 - testing
+- avatar view
+- deployment
