@@ -22,7 +22,7 @@
      * [Levels (txt, json)](Levels)
   * Misc
      * [State Provider](state-provider)
-     * [Fog of War](fog-of-war) - todo
+     * [Fog of War](fog-of-war) 
 * Workers
 * [Reverse proxy](reverse-proxy)
 * [Django](django) - todo
