@@ -1,4 +1,4 @@
-[Main Page](Home) - todo
+[Main Page](Home) 
 
 ***
 **Overview**
@@ -33,7 +33,6 @@
 ***
 * [Testing](Testing)
 * [Deployment](deployment) - todo
-* [Kubernetes](kubernetes) - todo
 ***
 **Info**
 * [Useful links](links)
