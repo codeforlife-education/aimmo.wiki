@@ -26,6 +26,8 @@ The Nginx configurations works as follows:
 - when a request arrives at the `/game/<id>` resource the proxy pass to arrive at the correct pod is received
 - the rest of the configuration requests upgrade in order to use the WebSockets protocol(which we use with the Socket.IO API)
 
+#### Ingress
+
 We have a simple Ingress configuration that sends all the requests to the Nginx reverse proxy. The reverse proxy is exposed to the external network. Our configuration is identical to the single back-end on in the Ingress documentation for Kubernetes.
 
 ```
@@ -38,3 +40,9 @@ spec:
     serviceName: aimmo-reverse-proxy
     servicePort: 80
 ```
+
+#### Useful links
+- [Services](https://kubernetes.io/docs/concepts/services-networking/service/)
+- [Nginx](https://www.nginx.com/resources/admin-guide/reverse-proxy/)
+- [Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/)
+- [Detailed networking](https://www.youtube.com/watch?v=SQ-ZF5oHm6w&list=PL7bmigfV0EqQiYdh9z_NSPrhwAww9siwg)
