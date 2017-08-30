@@ -22,12 +22,12 @@
      * [Levels (txt, json)](Levels)
   * Misc
      * [State Provider](state-provider)
-     * [Fog of War](fog-of-war)
+     * [Fog of War](fog-of-war) - todo
 * Workers
 * [Reverse proxy](reverse-proxy)
 * Django
   * [UI](UI) - old
-  * [Raphael-JS](raphael-js)
+  * [Raphael-JS](raphael-js) - todo
   * [Unity](Unity)
   * [Game API](game-api)
 
