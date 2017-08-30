@@ -57,10 +57,9 @@ All of this settings should be overrided in a level to fit the needs of the leve
 ## Dependencies and other functionality
 
 Dependencies:
-* update -- used by TurnManager to update the world at each frame
-* clear_cell_actions -- used by TurnManager to tell WorldMap to clear actions
-* cells_to_create -- used by WorldState to retreive the cells to view
-    - used to know when to instantiate objects in the scene.
+* update - used by TurnManager to update the world at each frame
+* clear_cell_actions - used by TurnManager to tell WorldMap to clear actions
+* cells_to_create - used by WorldState to retreive the cells to view; used to know when to instantiate objects in the scene
 
 Misc:   
 * get_random_spawn_location - get a free habitable cell or IndexError
