@@ -174,4 +174,4 @@ for lvl in range(len(TXT_LEVELS) + 1, len(JSON_LEVELS) + len(TXT_LEVELS) + 1):
         .generate_json()
 ```
 
-
+**The map generator import the `LEVELS` variable and uses it to generate classes that are exposed as generators to the Django application.**
