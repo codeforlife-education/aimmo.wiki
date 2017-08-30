@@ -18,7 +18,7 @@
         * [Action](action)
         * [Pickups](pickups)
   * Map generation
-     * [Generators](generator)
+     * [Generators](generators)
      * [Levels (txt, json)](Levels)
   * Misc
      * [State Provider](state-provider)
