@@ -25,7 +25,7 @@
      * [Fog of War](fog-of-war) 
 * Workers
 * [Reverse proxy](reverse-proxy)
-* [Django](django) - todo
+* [Django](django) 
   * [Raphael-JS](raphael-js) 
   * [Unity](Unity)
   * [Game API](game-api)
