@@ -4,7 +4,18 @@
 
 _The integration tests are in review, [pull request #222](https://github.com/ocadotechnology/aimmo/pull/222),_
 
+We have two integration tests. A back-end only tests and an end-to-end test which tests 3 main scenarios.
 
+#### End-to-end tests
+
+We test 3 scenarios:
+1. Simple server start-up
+2. Try to use the service with wrong credentials
+3. Try to play the first level with a default created character
+        
+As most of the functionality is accessible using the API or other methods, we use simple requests rather than Selenium (though selenium should be easily be added to the module). Resources are exposed at plain paths inside aimmo-game/service. We can also use minikube with this test, but we need a different nginx configuration for this.
+
+The test class has two verbosity levels, the verbose one being useful for when tests don't pass.
 
 #### Setuptool
 
