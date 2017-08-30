@@ -1,3 +1,5 @@
+![](http://i.imgur.com/SGdTnsd.png)
+
 _For a general description of the game, instructions on how to setup the repository and the test suite, please refer to the README._
 
 _Each of the components described below is detailed on the menu on the right hand side._
