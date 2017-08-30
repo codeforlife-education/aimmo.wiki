@@ -1,6 +1,6 @@
-_For a general description of the game, instructions on how to setup the repository and the test suite, please refer to the README. 
+_For a general description of the game, instructions on how to setup the repository and the test suite, please refer to the README._
 
-Each of the components described below is detailed on the menu on the right hand side._
+_Each of the components described below is detailed on the menu on the right hand side._
 
 # Components
 AI:MMO consists of five main components, separated into their own directories. The UI runs in Google App Engine, the others run in [Google Container Engine](Google-Cloud) as separate Docker containers under [Kubernetes](http://kubernetes.io/). 
