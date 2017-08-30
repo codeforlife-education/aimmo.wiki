@@ -44,5 +44,5 @@ To register a level extend this class, this class is extended. All the levels de
 
 #### Unity levels (in folder _json_)
 
-### Level Exposure to the map generator
+### Level Exposure to the Map Generator
 
