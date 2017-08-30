@@ -32,7 +32,7 @@
 
 ***
 * [Testing](Testing)
-* [Deployment](deployment) - todo
+* [Deployment](deployment)
 ***
 **Info**
 * [Useful links](links)
