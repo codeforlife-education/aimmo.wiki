@@ -6,3 +6,4 @@
 - raphael js
 - world state
 - fog of war
+- testing
