@@ -29,8 +29,10 @@
   * [Raphael-JS](raphael-js) 
   * [Unity](Unity)
   * [Game API](game-api)
-* [Testing](Testing)
 
+***
+* [Testing](Testing)
+* [Deployment](deployment)
 ***
 **Info**
 * [Google Cloud](Google-Cloud)
