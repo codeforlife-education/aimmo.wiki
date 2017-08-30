@@ -42,6 +42,49 @@ To register a level extend this class, this class is extended. All the levels de
 
 #### Back-end levels (in folders _maps_ and _models_)
 
+The back-end levels are an easy way to convert a map described by one _map_ and one(multiple) _model(s)_ to a JSON level. The JSON format is the one fed to the Map Generator.
+
+An example `map.txt` look like this:
+```
+1 1 1 1 2 2 
+0 1 1 1 2 2
+0 0 1 1 2 2
+0 0 0 1 2 2
+0 0 0 0 2 2
+0 0 0 0 0 2
+```
+
+The `.txt` files is a one-to-one representation of a map that is transformed in a JSON by applying a model to it. A model is a list of JSONS that are used to transform a `.txt` map into a JSON. A model supports **transforms**, which are classes method calls. An example model looks like:
+
+```
+[
+  {
+    "code": "2",
+    "id" : "class:CellTransform.compute_id",
+    "x" : "class:CellTransform.get_x",
+    "y" : "class:CellTransform.get_y",
+    "sprite" : {
+      "width" : "400",
+      "height" : "400",
+      "path" : "Grass-400x400-isometric-top"
+    }
+  },
+  {
+    "code": "1",
+    "id" : "class:CellTransform.compute_id",
+    "x" : "class:CellTransform.get_x",
+    "y" : "class:CellTransform.get_y",
+    "sprite" : {
+      "width" : "512",
+      "height" : "1024",
+      "path" : "Obstacle-512x1024-isometric-top"
+    }
+  },
+  [...]
+]
+```
+
+
 #### Unity levels (in folder _json_)
 
 ### Level Exposure to the Map Generator
