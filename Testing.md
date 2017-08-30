@@ -6,6 +6,18 @@ _The integration tests are in review, [pull request #222](https://github.com/oca
 
 We have two integration tests. A back-end only tests and an end-to-end test which tests 3 main scenarios.
 
+#### Back-end test
+This test mostly tests the connection between the back-end and the Django service. We mock the Django server and verify that all the HTTP requests are made to the right resources.
+
+We use the HTTPMock library to verify the requests:
+```python
+       with HTTMock(mocker):
+            ans = requests.get(self.binder._SERVER_URL + received)
+            self.binder.assertEqual(len(mocker.urls_requested), 1)
+            self.binder.assertEqual("/players/api/games/" in mocker.urls_requested[0], True)
+       return ans.text
+```
+
 #### End-to-end tests
 
 We test 3 scenarios:
@@ -49,5 +61,9 @@ setup(
     [...]
 )
 ```
+
+#### Killing services
+
+Killing the local services can be done by killing the process tree that spawns the Django service from the top to the bottom. We need to kill the tree of processes in this order as some components might spawn other components. (e.g. game-creator or game)
 
 ### Coverage
