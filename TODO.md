@@ -1,2 +1,8 @@
 - update old wiki files
-- 
+- game api
+- workers
+- game creator
+- kubernetes 
+- raphael js
+- world state
+- fog of war
