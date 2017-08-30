@@ -17,7 +17,7 @@ As most of the functionality is accessible using the API or other methods, we us
 
 Most of the resources are pooled for multiple times, to give the site enough time for the resource to get deployed.
 
-```pyhton
+```python
     def __pool_callback(self, callback, tries):
         while tries > 0:
             tries -= 1
