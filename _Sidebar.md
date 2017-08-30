@@ -26,7 +26,7 @@
 * Workers
 * [Reverse proxy](reverse-proxy)
 * [Django](django) - todo
-  * [Raphael-JS](raphael-js) - todo
+  * [Raphael-JS](raphael-js) 
   * [Unity](Unity)
   * [Game API](game-api)
 * [Testing](Testing)
