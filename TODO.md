@@ -1,4 +1,5 @@
-- update old wiki files(?)
+- main page(?)
+- django(?)
 - workers (2)
 - game creator (1)
 - kubernetes + minikube.py (3)
