@@ -10,7 +10,7 @@ The action is processed by calling the apply function.
 * if the action is legal it is applied
 * if not it is rejected
 
-### Pickups and Effects
+#### [Pickups and Effects](pickup)
 
 A pickup is an object that is automatically grabbed by avatars in the same cell as the pickup. The pickup gets destroyed and generates an effect it is grabbed. An effect is an object that encapsulates a function that gets applied to an avatar on each turn. (see [Turn Manager](turn-manager))
 
