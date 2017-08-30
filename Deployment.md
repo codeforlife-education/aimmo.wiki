@@ -4,11 +4,16 @@ Our package Django app `players` is deployed to [Pypi](https://pypi.python.org/p
 
 The rest of the components are Dockerized. The Travis CI automatically recognizes the **Dockerfiles** inside of each of the modules and pushed the newly created images to the **Docker Hub Registry**. Each of the components are then pulled automatically by the Google Cloud Container Engine. 
 
-After all the Travis processes are finished, a curl request is made to the Semaphore CI. The Semaphore CI is responsible for orchestrating the deployment processes for all the Code For Life repositories. The Django application `aimmo` is installed directly from Pypi together with all the other modules. The application is integrated inside the bigger application using a hook that can be found in [this repository](https://github.com/ocadotechnology/codeforlife-deploy-appengine).
+After all the Travis processes are finished, a curl request is made to the Semaphore CI. The Semaphore CI is responsible for orchestrating the deployment processes for all the Code For Life repositories. The Django application `aimmo` is installed directly from Pypi together with all the other modules. Due to the modularity of Django, the aimmo app can be just plugged inside the bigger Django project.
+
+The application is then deployed to the Google Cloud. This finishes our build.
+
+Once the application is deployed to the Google Cloud, it needs to find the other services. The discovery of the game services provided is done using a hook that can be found in [this repository](https://github.com/ocadotechnology/codeforlife-deploy-appengine). 
 
 ```python
 AIMMO_GAME_SERVER_LOCATION_FUNCTION = lambda game: ('http://staging.aimmo.codeforlife.education', "/game/%s/socket.io" % game)
 ```
- 
-_The aimmo-unity project is currently not integrated into this pipeline, but we plan using Google Cloud Storage to upload the new versions of the Unity WebGL deployment to the Google Cloud._
 
+The Reverse Proxy that was deployed during the Travis build phase of the pipeline will provide a proxy pass for any request that arrives to an url `http://staging.aimmo.codeforlife.education/game/<id>/` to the specific pod of the Kubernetes Cluster. The pods are exposed to the cluster via services. For more networking and kubernates details please consult the [useful links page](links).
+
+_The aimmo-unity project is currently not integrated into this pipeline, but we plan using Google Cloud Storage to upload the new versions of the Unity WebGL deployment to the Google Cloud._
