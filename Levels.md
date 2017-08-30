@@ -174,4 +174,26 @@ for lvl in range(len(TXT_LEVELS) + 1, len(JSON_LEVELS) + len(TXT_LEVELS) + 1):
         .generate_json()
 ```
 
-**The map generator import the `LEVELS` variable and uses it to generate classes that are exposed as generators to the Django application.**
+**The map generator imports the `LEVELS` variable and uses it to generate classes that are exposed as generators to the Django application.** We generate all the classes completely automatically in the function:
+
+```python
+def generate_level_class(level_nbr, LEVELS=LEVELS, COMPLETION_CHECKS=COMPLETION_CHECKS):`
+    [...]
+    def get_map_by_level(level_id):
+        [...]
+
+    ret_class = type(level_name, (JsonLevelGenerator,), {
+        "get_map": get_map_by_level(level_id),
+        "check_complete": COMPLETION_CHECKS[level_id]
+    })
+
+    return ret_class
+
+for cur_level in xrange(1, len(LEVELS) + 1):
+    gen_class = generate_level_class(cur_level)
+
+# append the new generated classes to the current module
+setattr(current_module, gen_class.__name__, gen_class)
+```
+
+### Translating JSON to internal objects
