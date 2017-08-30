@@ -21,6 +21,8 @@ Cheat sheets:
 
 ***
 
+### Google Cloud
+
 Install GCloud SDK:
 
 `> export CLOUD_SDK_REPO="cloud-sdk-$(lsb_release -c -s)"`
