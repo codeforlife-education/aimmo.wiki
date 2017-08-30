@@ -15,6 +15,22 @@ We test 3 scenarios:
         
 As most of the functionality is accessible using the API or other methods, we use simple requests rather than Selenium (though selenium should be easily be added to the module). Resources are exposed at plain paths inside aimmo-game/service. We can also use minikube with this test, but we need a different nginx configuration for this.
 
+Most of the resources are pooled for multiple times, to give the site enough time for the resource to get deployed.
+
+```pyhton
+    def __pool_callback(self, callback, tries):
+        while tries > 0:
+            tries -= 1
+            time.sleep(1)
+            try:
+                if callback():
+                    return
+                    break
+            except:
+                print("Waiting for resource...")
+        self.assertTrue(False)
+```
+
 The test class has two verbosity levels, the verbose one being useful for when tests don't pass.
 
 #### Setuptool
