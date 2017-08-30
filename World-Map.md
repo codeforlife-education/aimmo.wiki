@@ -53,3 +53,18 @@ All the map updates are regulated using the settings of a map. Some useful setti
 * PICKUP_SPAWN_CHANCE - a regulation parameter similar to SCORE_DESPAWN_CHANCE
 
 All of this settings should be overrided in a level to fit the needs of the level design. More documentation on levels can be found [here](levels). 
+
+## Dependencies and other functionality
+
+Dependencies:
+* update -- used by TurnManager to update the world at each frame
+* clear_cell_actions -- used by TurnManager to tell WorldMap to clear actions
+* cells_to_create -- used by WorldState to retreive the cells to view
+    - used to know when to instantiate objects in the scene.
+
+Misc:   
+* get_random_spawn_location - get a free habitable cell or IndexError
+* can_move_to - assert if avatar can move to location
+* attackable_avatar - return the avatar attackable at the given location, or None
+
+Most of the misc functions generate coupling with many other classes, making this class reasonably hard to decouple. 
