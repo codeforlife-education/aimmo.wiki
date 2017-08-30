@@ -30,7 +30,7 @@ Map dimension functionality:
 * num_rows
 * num_cells
 
-### Central functionality and dependencies 
+### The Update Cycle 
 
 The most important responsibility of the world map class is the self update after the intended character moves have been recored by the turn manager. The function `udpate` is called by the [Turn Manager](turn-manager). 
 
