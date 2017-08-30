@@ -9,7 +9,7 @@ The Unity client can be time consuming to work with in the back-end, thus we hav
 
         socket.on('world-update', function(msg) {
             worldUpdate(msg);
-});
+        });
 ```
 
 All the needed data from the Django server is passed through templating, in a similar way the [Unity](unity) connection is done.
