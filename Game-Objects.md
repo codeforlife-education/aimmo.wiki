@@ -42,5 +42,25 @@ The exposed interface is:
     * the action gets applied or rejected accordingly
 * reject 
     * attaches a (failed) event to the avatar
+The general processing of an actions is done by applying the action if it is legal and rejecting it if is not.
+
+Each of the 3 elements of the interface are implemented differently by different types of actions. 
+
+The current types of actions as:
+* WaitAction
+    * wait is always legal
+    * no actions get attached to the avatar
+*  MoveAction
+    * is_legal 
+       * the responsibility is passed to world_map
+    * apply
+       * adds a move event to the avatar
+       * change the avatar's world view
+       * updates the map accordingly
+    * reject
+       * the failed event is added to the avatar
+    * overrides the processing of the action
+       * the action is chained in the action list of a cell 
+       * see [World Map](world-map) and [Turn Manager](turn-manager) for details
 
 ### Pickups and Effects
