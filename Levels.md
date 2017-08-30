@@ -151,3 +151,21 @@ The Unity levels get generated using the **AI:MMO Unity Level Generation tool** 
 
 ### Level Exposure to the Map Generator
 
+We use the builder design pattern to generate levels from both formats. All the levels are automatically prepared for export by walking through the folders models, maps and json. A code snippet can be found below:
+```python
+LEVELS = {}
+
+TXT_LEVELS = os.listdir(_MAPS_FOLDER)
+TXT_LEVELS.sort()
+for lvl in range(1, len(TXT_LEVELS) + 1):
+    lvl_id = "level" + str(lvl)
+    LEVELS[lvl_id] = RawLevelGenerator().by_parser(CellParser()).by_map(TXT_LEVELS[lvl - 1]).by_models(["objects.json"]).generate_json()
+
+JSON_LEVELS = os.listdir(_JSON_FOLDER)
+JSON_LEVELS.sort()
+for lvl in range(len(TXT_LEVELS) + 1, len(JSON_LEVELS) + len(TXT_LEVELS) + 1):
+    lvl_id = "level" + str(lvl)
+    LEVELS[lvl_id] = RawJSONLevelGenerator().by_json_level_name(JSON_LEVELS[lvl - len(TXT_LEVELS) - 1]).generate_json()
+```
+
+
