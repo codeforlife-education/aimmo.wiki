@@ -17,8 +17,10 @@ The main functionality is:
 * decide action - fetches an action from the worker and updates the current action to be executed
 * clear action
 * add event - attaches an event to the event setting -- _not yet used_
-(* die - dies and respawns at new location
-* damage - take damage)
+
+There is also some functionality not fully used/implemented:
+* die - dies and respawns at new location
+* damage - take damage
 
 ### Actions
 
