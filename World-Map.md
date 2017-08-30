@@ -32,3 +32,17 @@ Map dimension functionality:
 
 ### Central functionality and dependencies 
 
+The most important responsibility of the world map class is the self update after the intended character moves have been recored by the turn manager. The function `udpate` is called by the [Turn Manager](turn-manager). 
+
+_This functionality is quite broad and could be considered for refactoring in a different class._
+
+The update cycle is as follows:
+* update avatars
+   * apply score: each avatar received a score
+   * apply pickups: each avatar grabs a pickup if present
+* update map:
+   * expand the map so that it fits the size of the avatars if more avatars arrive
+   * reset score locations: new score locations are generated
+   * add pickups: new pickups are generated
+
+Map expansion 
