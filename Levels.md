@@ -159,13 +159,19 @@ TXT_LEVELS = os.listdir(_MAPS_FOLDER)
 TXT_LEVELS.sort()
 for lvl in range(1, len(TXT_LEVELS) + 1):
     lvl_id = "level" + str(lvl)
-    LEVELS[lvl_id] = RawLevelGenerator().by_parser(CellParser()).by_map(TXT_LEVELS[lvl - 1]).by_models(["objects.json"]).generate_json()
+    LEVELS[lvl_id] = RawLevelGenerator()
+       .by_parser(CellParser())
+       .by_map(TXT_LEVELS[lvl - 1])
+       .by_models(["objects.json"])
+       .generate_json()
 
 JSON_LEVELS = os.listdir(_JSON_FOLDER)
 JSON_LEVELS.sort()
 for lvl in range(len(TXT_LEVELS) + 1, len(JSON_LEVELS) + len(TXT_LEVELS) + 1):
     lvl_id = "level" + str(lvl)
-    LEVELS[lvl_id] = RawJSONLevelGenerator().by_json_level_name(JSON_LEVELS[lvl - len(TXT_LEVELS) - 1]).generate_json()
+    LEVELS[lvl_id] = RawJSONLevelGenerator()
+        .by_json_level_name(JSON_LEVELS[lvl - len(TXT_LEVELS) - 1])
+        .generate_json()
 ```
 
 
