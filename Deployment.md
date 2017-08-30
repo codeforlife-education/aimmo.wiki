@@ -2,7 +2,7 @@ We use Travis for contiguous integration. The Travis CI is the first step in our
 
 Our package Django app `players` is deployed to [Pypi](https://pypi.python.org/pypi/aimmo) and we use [Versioneer](https://github.com/warner/python-versioneer) for package versioning.
 
-The rest of the components are Dockerized. The Travis CI automatically recognizes the `Dockerfiles` inside of each of the modules and pushed the newly created images to the `Docker Hub Registry`. Each of the components are then pulled automatically by the Google Cloud Container Engine. 
+The rest of the components are Dockerized. The Travis CI automatically recognizes the **Dockerfiles** inside of each of the modules and pushed the newly created images to the **Docker Hub Registry**. Each of the components are then pulled automatically by the Google Cloud Container Engine. 
 
 After all the Travis processes are finished, a curl request is made to the Semaphore CI. The Semaphore CI is responsible for orchestrating the deployment processes for all the Code For Life repositories. The Django application `aimmo` is installed directly from Pypi together with all the other modules. The application is integrated inside the bigger application using a hook that can be found in [this repository](https://github.com/ocadotechnology/codeforlife-deploy-appengine).
 
