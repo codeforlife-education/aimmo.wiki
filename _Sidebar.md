@@ -33,6 +33,7 @@
 ***
 * [Testing](Testing)
 * [Deployment](deployment) - todo
+* [Kubernetes](kubernetes) - todo
 ***
 **Info**
 * [Google Cloud](Google-Cloud)
