@@ -1,6 +1,6 @@
 Found in file: world_state.py
 
-The world state class servers act as a gateway/buffer between the updates generated in different parts of the back-end and the data emitted by the socket.
+The world state class servers acts as a gateway/buffer between the updates generated in different parts of the back-end and the data emitted by the socket.
 
 It contains all the parameters that need to be sent to the client every time the world is updated. These are:
 * Player (aka avatars) creation, deletion and update.
@@ -65,7 +65,7 @@ A typical initial state sent by the server may look like:
    }
 ``` 
 
-A typical update, on the other hand, should be much more lightweight, and have most of the data in the update part:
+A typical update, on the other hand, should be much more lightweight and have most of the data in the update part:
 
 ```
    {
@@ -104,4 +104,4 @@ A typical update, on the other hand, should be much more lightweight, and have m
    }
 ```
 
-Each avatar has its own personalized view of the world, this feature being implemented in [pull request 223](https://github.com/ocadotechnology/aimmo/pull/223). This feature is crucial for the Unity client in big worlds as the view of each avatar will be always small enough to put very few pressure on obeject rendering.
+Each avatar has its own personalized view of the world, this feature being implemented in [pull request 223](https://github.com/ocadotechnology/aimmo/pull/223). This feature is crucial for the Unity client in big worlds as the view of each avatar will be always small enough to put very few pressure on object rendering.
