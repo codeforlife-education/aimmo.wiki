@@ -18,3 +18,14 @@ Cheat sheets:
 - [Google Cloud Cheat Sheet](https://gist.github.com/pydevops/cfd1be52b5257be9c0b8cde6cea5472a)
 - [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet)
 - [Dockerfile reference](https://docs.docker.com/engine/reference/builder/#cmd)
+
+Socket.IO:
+* [Python Socket.IO Flusk Server](https://flask-socketio.readthedocs.io/en/latest/)
+* [Javascript Socket.IO Client](https://github.com/socketio/socket.io-client)
+* [WebSockets Protocol](https://tools.ietf.org/html/rfc6455)
+
+WebGL Unity Deployment:
+* [Web GL Manual Build](https://docs.unity3d.com/Manual/webgl-building.html)
+* [Build Pipeline API](https://docs.unity3d.com/ScriptReference/BuildPipeline.html)
+* [Web GL Linux CLI Build](https://github.com/ocadotechnology/aimmo-unity/blob/5c0110adf0b40b49df63041dba545947f4336c04/UnityProject/Assets/Editor/WebGLBuilder.cs)
+* [Web Assembly](http://webassembly.org/)
