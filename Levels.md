@@ -208,3 +208,35 @@ The Django application asks for a Level generator through the API. The Flusk Mic
 ```
 
 ### Translating JSON to internal objects
+
+Our output from levels.py look like this:
+
+```
+   {
+      "x":-1.0000,
+      "y":2.0000,
+      "code":"ObstacleGenerator",
+      "sprite":{
+         "width":400,
+         "height":400,
+         "path":"Grass-400x400-isometric-top"
+      }
+   }
+```
+
+We want to convert this to internal objects. We have special classes for this, which are called "decoders". A decoder is a class that receives a JSON and returns a [World Map](world-map). 
+
+We have several decoders, each one being registered for a specific code. In the JSON above, the code would be "ObstacleGenerator". A simple decoder example is the one for the Object:
+
+```
+class ObstacleDecoder(Decoder):
+    def decode(self, json, world_map):
+        x, y = int(json["x"]), int(json["y"])
+        world_map.get_cell(Location(x, y)).cell_content = Obstacle(get_sprite(json))
+```
+
+You can see that the x and y coordinates are parsed from the JSON. Also, the sprite description is parsed and passed along to the cell content. The sprite is used to render the right textures things in the front-end.
+
+#### Final note (a.k.a. keeping the Unity-Game communication consistent)
+
+A **model** should be a self-documenting specification for how the back-end maps are generated. It is useful to try to have the exact same specification for the models as the specification for the files that come from Unity exports.
