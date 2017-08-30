@@ -29,3 +29,6 @@ Map dimension functionality:
 * num_cols
 * num_rows
 * num_cells
+
+### Central functionality and dependencies 
+
