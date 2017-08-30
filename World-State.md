@@ -1,3 +1,5 @@
+Found in file: world_state.py
+
 The world state class servers as a gateway/buffer between the updates generated in different parts of the back-end and the data emitted by the socket.
 
 It contains all the parameters that need to be sent to the client every time the world is updated. These are:
