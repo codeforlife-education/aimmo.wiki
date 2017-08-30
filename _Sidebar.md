@@ -5,7 +5,7 @@
 * Game Creator
 * [Game](Game)
   * Communication      
-     * [Flusk Microservice](flusk-microservice)
+     * [Flask Microservice](flask-microservice)
      * [World State](world-state)
      * [Avatar View](avatar-view)
   * Daemons
