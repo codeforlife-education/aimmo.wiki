@@ -45,4 +45,11 @@ The update cycle is as follows:
    * reset score locations: new score locations are generated
    * add pickups: new pickups are generated
 
-Map expansion 
+All the map updates are regulated using the settings of a map. Some useful settings fields are:
+* TARGET_NUM_CELLS_PER_AVATAR - probably the most important setting for a map; it regulates the size of the map by number of avatars; to make the map static, we override it for the [levels](Levels)
+* TARGET_NUM_SCORE_LOCATIONS_PER_AVATAR - used to regulate the number of score locations; the new score locations are generated randomly and added to the map
+* SCORE_DESPAWN_CHANCE - another parameter to regulate the score cells generation; the game is more dynamic as some score cells are getting removed each turn and new ones are generated, giving the player the impressing of score cells moving around
+* TARGET_NUM_PICKUPS_PER_AVATAR - regulate the number of pickups similarly to how the number of score locations are regulated
+* PICKUP_SPAWN_CHANCE - a regulation parameter similar to SCORE_DESPAWN_CHANCE
+
+All of this settings should be overrided in a level to fit the needs of the level design. More documentation on levels can be found [here](levels). 
