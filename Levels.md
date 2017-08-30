@@ -119,5 +119,35 @@ A **model** is an array of jsons. Each json has an associated code. By that asso
 
 #### Unity levels (in folder _json_)
 
+The Unity levels get generated using the **AI:MMO Unity Level Generation tool** from this [repository](https://github.com/ocadotechnology/aimmo-unity/). These are already JSON (loosely) formatted and ready for exporting. A such example of a level looks like:
+
+```
+[
+   {
+      "x":-1.0000,
+      "y":2.0000,
+      "code":"ObstacleGenerator",
+      "sprite":{
+         "width":400,
+         "height":400,
+         "path":"Grass-400x400-isometric-top",
+
+      }
+   },
+   {
+      "x":0.0000,
+      "y":0.0000,
+      "code":"ObstacleGenerator",
+      "sprite":{
+         "width":512,
+         "height":1485,
+         "path":"brick-512x1485-isometric-windows-left",
+
+      }
+   },
+   [...]
+]
+```
+
 ### Level Exposure to the Map Generator
 
