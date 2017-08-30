@@ -1,4 +1,4 @@
-Useful links on Kubernetes, Docker and Containers in general:
+Kubernetes, Docker and Containers in general:
 - [Containers and Cloud general information](https://www.youtube.com/watch?v=EnJ7qX9fkcU&list=PL7bmigfV0EqTCJP9O1xtnxwdjxo4CztA-)
 - [Docker Overview](https://docs.docker.com/get-started/)
 - [Kubernetes Overview](https://kubernetes.io/docs/concepts/overview/what-is-kubernetes/)
