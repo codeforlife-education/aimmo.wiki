@@ -1,6 +1,6 @@
-The full implementation of this service is found in the _service.py_. The resource exposed by the service are exposed through Socket.IO. The micro-service receives base link from the creator and runs the service at that link. This link is passed in the environment as 'GAME_API_URL'. This link is exposed to the Kubernetes cluster through a reverse proxy.
+The full implementation of this service is found in the _service.py_. The resources exposed by the service are exposed through Socket.IO. The micro-service receives base link from the creator and runs the service at that link. This link is passed in the environment as 'GAME_API_URL'. This link is exposed to the Kubernetes cluster through a reverse proxy.
 
-Other resources can be added for testing, but they should not be exposed via the reverse proxy. This approach is used in the our integration tests -- yet to be merged [#222](https://github.com/ocadotechnology/aimmo/pull/222). 
+Other resources can be added for testing but they should not be exposed via the reverse proxy. This approach is used in the our integration tests -- yet to be merged [#222](https://github.com/ocadotechnology/aimmo/pull/222). 
 
 The communication protocol looks something like this:
 ```
