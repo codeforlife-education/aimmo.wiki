@@ -14,7 +14,7 @@ The specific controller are found inside `view.py`.
 We use a JS reverse proxy exposed to the JS application, so we can easily access the resource URLs from Javascript.
 
 ```python
-    url(r'^jsreverse/$', 'django_js_reverse.views.urls_js', name='aimmo/js_reverse'),  # TODO: Pull request to make django_js_reverse.urls 
+    url(r'^jsreverse/$', 'django_js_reverse.views.urls_js', name='aimmo/js_reverse'),   
 ```
 
 An example of resource access from JS is:
