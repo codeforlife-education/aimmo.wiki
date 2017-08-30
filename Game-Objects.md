@@ -1,4 +1,4 @@
-Each type of object has its detailed Wiki.
+Note: Each type of object has its detailed Wiki.
 
 #### [Avatars](avatar-wrapper)
 
