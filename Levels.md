@@ -84,6 +84,8 @@ The `.txt` files is a one-to-one representation of a map that is transformed in 
 ]
 ```
 
+##### Terminology
+
 
 #### Unity levels (in folder _json_)
 
