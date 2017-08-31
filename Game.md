@@ -26,7 +26,7 @@ Files for the game are stored in `aimmo-game`.
 
 The entry point of the micro-service is service.py. The service coordinates several internal components and provides an interface for the [UI](ui) to communicate with it.  The service coordinates the following components:
 
-* [Flask Micro-service](Flask-Microservice) - exposes through Socket.IO(more details [here](Unity)) the world state visible by a client
+* [Flask Micro-service](Flask-Microservice) - exposes through Socket.IO (more details [here](Unity)) the world state visible by a client
 * [Worker Manager](Worker-Manager) - the room loop responsible for updating the user's code, user arrival and departure
 * [Turn Manager](Turn-Manager) - the game loop that pools each worker for an action to execute and the updates the game environment
 
