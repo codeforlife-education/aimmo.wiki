@@ -22,7 +22,7 @@ Once per turn it will:
 
 Files for the game are stored in `aimmo-game`.
 
-### Iternal architecture
+### Internal architecture
 
 The entry point of the micro-service is service.py. The service coordinates several internal components and provides an interface for the [UI](ui) to communicate with it.  The service coordinates the following components:
 
