@@ -4,7 +4,7 @@ The loop runs as follows:
 * remove the users with different code
 * add missing users
 * delete extra users: i.e. users that have no code
-* update main avatar -- obsolete, see [Flusk Microservice](flusk-microservice)
+* update main avatar -- obsolete, see [Flask Microservice](flask-microservice)
 
 At each update the list of users is pulled from the [Django game API](game-api), which retrieves the data from the database.
 
