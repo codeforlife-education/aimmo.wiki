@@ -18,11 +18,11 @@ Setup project:
 
 ***
 
-See kubernates dashboard:
+See kubernetes dashboard:
 
 `> kubectl proxy`
 
-To see the Kubernates dashboard at:
+To see the Kubernetes dashboard at:
   http://127.0.0.1:8000/ui
 
 ***
