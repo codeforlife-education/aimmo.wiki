@@ -2,7 +2,7 @@
 
 ***
 **Overview**
-* Game Creator
+* [Game Creator](game-creator)
 * [Game](Game)
   * Communication      
      * [Flask Microservice](flask-microservice)
@@ -23,7 +23,7 @@
   * Misc
      * [State Provider](state-provider)
      * [Fog of War](fog-of-war) 
-* Workers
+* [Workers](workers)
 * [Reverse proxy](reverse-proxy)
 * [Django](django) 
   * [Raphael-JS](raphael-js) 
@@ -33,6 +33,7 @@
 ***
 * [Testing](Testing)
 * [Deployment](deployment)
+* [Kubernetes](kube)
 ***
 **Info**
 * [Useful links](links)
