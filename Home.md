@@ -20,7 +20,7 @@ AI:MMO consists of five main components, separated into their own directories. T
 # To contributors
 _The documentation describes the state of the project at the date of 3rd September 2017._
 
-_After modifying major parts in the logic, you can document them in the Wiki! If a specific feature is not yet merged please specify the branch and pull request inside the Wiki page and reference the wiki page in the pull request. _
+_After modifying major parts in the logic, you can document them in the Wiki! If a specific feature is not yet merged please specify the branch and pull request inside the Wiki page and reference the wiki page in the pull request._
 
 __Thank you for your work!__
 
