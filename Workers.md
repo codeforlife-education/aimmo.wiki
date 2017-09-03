@@ -2,6 +2,14 @@ The game worker is subordinated to the [game](game). The worker has two componen
 
 #### The initialization 
 
+The initialization of the worker has the responsibility of getting the user code and a set of options that the avatar uses at initialization. When the user updates the code in the [code editor](https://ace.c9.io/), the code gets saved in the database. 
+
+Updating the code of an user is done with the help of the database through the [game API](game-api). The game API resource for getting the code and for posting new code is shared: when a GET is made, we receive the avatar code, a POST is made, we update the avatar code.
+
+The code and options are saved inside a directory. The directory is built when the `initilization.py` file is exected. The [LocalWorkerManager](worker-manager)(from [Game](game)) does not call the initialization.py function, updating the files by hand, then running the service.py. The [KubernetesWorkerManager](worker-manger)(from [Game](game)) run both functions by running the shell file `run.py`.
+
+The code is retrieved from 
+
 #### The service 
 
 After the avatar code has been imported from the database, via the [game API](game-api) during initialization.
