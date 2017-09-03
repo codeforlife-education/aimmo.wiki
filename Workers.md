@@ -16,7 +16,7 @@ export PYTHONPATH=$dir:$PYTHONPATH
 exec python ./service.py $1 $2 $dir
 ```
 
-The API call is made indirectly by calling a resource exposed inside the [Game's Flask Service](flask-microservice). This resource's URL would looks something like `http://game-5/player/1`. Worker manager's `get_code` method does a get at the [API](game-api) resource `code`. __As we can observe, the options json file is not yet used.__  
+The API call is made indirectly by calling a resource exposed inside the [Game's Flask Service](flask-microservice). This resource's URL would looks something like `http://game-5/player/1`. Worker manager's `get_code` method does a get at the [API](game-api) resource `code`. _As we can observe, the options json file is not yet used._
 
 ```python
 @app.route('/player/<player_id>')
