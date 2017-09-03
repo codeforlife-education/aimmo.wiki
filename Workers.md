@@ -33,10 +33,19 @@ def player_data(player_id):
 
 #### The service 
 
-After the avatar code has been imported from the database, via the [game API](game-api) during initialization.
+The service runs after the avatar code has been imported from the database as explained above.
 
-Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The simulation is different for the worker from the simulation of the game. 
+Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The simulation is different for the worker from the simulation of the game. The [Game's](game) [Turn Manager](turn-manager) does a POST at this resource to get the state that has to be decided by the worker that runs the users code.
 
-For example, the **world map** object has a much smaller responsibility then [game's version](world-map). The idea behind this is that the worker has to handle only **a state of the world** at a time and decide an action for its avatar. 
+For example, the **world map** object has a much smaller responsibility then [game's version](world-map), being mostly an utility that allows accessing map characteristics such as cells, the cell content, visibility of a cell, and so on. The idea behind this is that the worker has to handle only **a state of the world** at a time and decide an action for its avatar. 
 
+Another important object is the Avatar State. Opposed to the game's avatar, the avatar seen by the user is only an object that encapsulates the avatar's state:
 
+```python 
+class AvatarState(object):
+    def __init__(self, location, health, score, events):
+        self.location = Location(**location)
+        self.health = health
+        self.score = score
+        self.events = events
+```
