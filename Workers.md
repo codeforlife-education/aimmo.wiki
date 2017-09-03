@@ -37,6 +37,10 @@ The service runs after the avatar code has been imported from the database as ex
 
 Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The user's code is retrieved from the directory that was build during the initialization phase. 
 
+```shell
+export PYTHONPATH=$dir:$PYTHONPATH
+```
+
 ```python
 from avatar import Avatar
 global worker_avatar
