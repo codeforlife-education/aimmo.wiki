@@ -22,6 +22,6 @@ _The documentation describes the state of the project at the date of 3rd Septemb
 
 _After modifying major parts in the logic, you can document it in the wiki. If you do that, please modify the date below._
 
-_Thank you for your work!_
+__Thank you for your work!__
 
 ![](http://i.imgur.com/QOcbedP.jpg)
