@@ -17,7 +17,7 @@ AI:MMO consists of five main components, separated into their own directories. T
 * Avatar: a user's in-game representation. A user can have up to one per game.
 * User: a single person with an account.
 
-#### To contributors
+# To contributors
 _The documentation describes the state of the project at the date of 3rd September 2017._
 
 _After modifying major parts in the logic, you can document it in the wiki. If you do that, please modify the date below._
