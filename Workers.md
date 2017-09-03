@@ -1,6 +1,6 @@
 The game worker is subordinated to the [game](game). The worker has two components: initialization and the service.
 
-#### The initialization 
+### The initialization 
 
 The initialization of the worker has the responsibility of getting the user code and a set of options that the avatar uses at initialization. When the user updates the code in the [code editor](https://ace.c9.io/), the code gets saved in the database. 
 
@@ -31,11 +31,18 @@ def player_data(player_id):
 
 
 
-#### The service 
+### The service 
 
 The service runs after the avatar code has been imported from the database as explained above.
 
-Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The user's code is retrieved from the directory that was build during the initialization phase. The service assumes the user's `Avatar` class implements the method `handle_turn` and acts accordingly:
+Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The user's code is retrieved from the directory that was build during the initialization phase. 
+
+```python
+from avatar import Avatar
+global worker_avatar
+```
+
+The service assumes the user's `Avatar` class implements the method `handle_turn` and acts accordingly:
 
 ```python
 @app.route('/turn/', methods=['POST'])
