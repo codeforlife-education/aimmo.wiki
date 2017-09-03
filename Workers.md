@@ -35,7 +35,17 @@ def player_data(player_id):
 
 The service runs after the avatar code has been imported from the database as explained above.
 
-Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The simulation is different for the worker from the simulation of the game. The [Game's](game) [Turn Manager](turn-manager) does a POST at this resource to get the state that has to be decided by the worker that runs the users code.
+Each worker listens to POST requests for processing a turn. The data that the worker receives has the form of a **world map** and an **avatar state**. The user's code is retrieved from the directory that was build during the initialization phase. The service assumes the user's `Avatar` class implements the method `handle_turn` and acts accordingly:
+
+```python
+@app.route('/turn/', methods=['POST'])
+def process_turn():
+   [...]
+   action = worker_avatar.handle_turn(avatar_state, world_map)
+   return flask.jsonify(action=action.serialise())
+```
+
+The simulation is different for the worker from the simulation of the game. The [Game's](game) [Turn Manager](turn-manager) does a POST at this resource to get the state that has to be decided by the worker that runs the users code. 
 
 For example, the **world map** object has a much smaller responsibility then [game's version](world-map), being mostly an utility that allows accessing map characteristics such as cells, the cell content, visibility of a cell, and so on. The idea behind this is that the worker has to handle only **a state of the world** at a time and decide an action for its avatar. 
 
