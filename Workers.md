@@ -40,6 +40,7 @@ Each worker listens to POST requests for processing a turn. The data that the wo
 ```python
 from avatar import Avatar
 global worker_avatar
+worker_avatar = Avatar(**options)
 ```
 
 The service assumes the user's `Avatar` class implements the method `handle_turn` and acts accordingly:
