@@ -33,7 +33,6 @@
 ***
 * [Testing](Testing)
 * [Deployment](deployment)
-* [Kubernetes](kube)
 ***
 **Info**
 * [Useful links](links)
