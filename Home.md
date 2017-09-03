@@ -4,8 +4,6 @@ _For a general description of the game, instructions on how to setup the reposit
 
 _Each of the components described below is detailed on the menu on the right-hand side._
 
-_The documentation describes the state of the project at the date of 3rd September 2017._
-
 # Components
 AI:MMO consists of five main components, separated into their own directories. The UI runs in Google App Engine, the others run in [Google Container Engine](Google-Cloud) as separate Docker containers under [Kubernetes](http://kubernetes.io/). 
 
@@ -18,3 +16,10 @@ AI:MMO consists of five main components, separated into their own directories. T
 # Terminology
 * Avatar: a user's in-game representation. A user can have up to one per game.
 * User: a single person with an account.
+
+#### To contributors
+_The documentation describes the state of the project at the date of 3rd September 2017._
+_After modifying major parts in the logic, you can document it in the wiki. If you do that, please modify the date below._
+_Thank you for your work!_
+
+![](http://i.imgur.com/QOcbedP.jpg)
