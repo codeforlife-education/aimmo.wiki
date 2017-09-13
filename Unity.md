@@ -75,7 +75,7 @@ More information on deployment can be found inside the [AI:MMO Unity repository]
 ### Useful links
 
 Socket.IO:
-* [Python Socket.IO Flusk Server](https://flask-socketio.readthedocs.io/en/latest/)
+* [Python Socket.IO Flask Server](https://flask-socketio.readthedocs.io/en/latest/)
 * [Javascript Socket.IO Client](https://github.com/socketio/socket.io-client)
 * [WebSockets Protocol](https://tools.ietf.org/html/rfc6455)
 
