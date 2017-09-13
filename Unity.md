@@ -6,7 +6,7 @@ We use [specialized plugin](https://github.com/ocadotechnology/aimmo-unity/tree/
 
 ### Integration with Django and Javascript
 
-The [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity) deploys to WebGL. The Djnago server servers the deployed Unity client, but the communication script has to tweaked to reference a [socket.io](https://socket.io/) Javascipt implementation as the Unity build does not reference all the dependencies. 
+The [AI:MMO Unity repository](https://github.com/ocadotechnology/aimmo-unity) deploys to WebGL. The Django server servers the deployed Unity client, but the communication script has to tweaked to reference a [socket.io](https://socket.io/) Javascipt implementation as the Unity build does not reference all the dependencies. 
 
 The template should reference the right locations for the deployed files as below:
 
