@@ -119,7 +119,7 @@ A **model** is an array of jsons. Each json has an associated code. By that asso
 
 #### Unity levels (in folder _json_)
 
-The Unity levels get generated using the **AI:MMO Unity Level Generation tool** from this [repository](https://github.com/ocadotechnology/aimmo-unity/). These are already JSON (loosely) formatted and ready for exporting. A such example of a level looks like:
+The Unity levels get generated using the **AI:MMO Unity Level Builder tool** from this [repository](https://github.com/ocadotechnology/aimmo-unity/). These are already JSON (loosely) formatted and ready for exporting. A such example of a level looks like:
 
 ```
 [
