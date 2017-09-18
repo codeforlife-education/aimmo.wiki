@@ -1,7 +1,8 @@
 Encapsulates the entire game state, including avatars, their code, and the world.
     
-Used by: [Turn Manager](turn-manager)
-Found in file: `game_state.py`
+**Used by:** [Turn Manager](turn-manager)
+
+**Found in file:** `game_state.py`
 
 Interface:
 - get_state_for: 
