@@ -10,7 +10,7 @@ AI:MMO consists of five main components, separated into their own directories. T
 * [The UI](django) (`players` directory): a Django app used for the front-end and database interaction (one globally). The UI is in the process of being transitioned to [Unity](Unity).
 * [Games](game): holds and updates the game state (one per game).
 * [The Game Creator](game-creator): responsible for creating games (one globally).
-* [Workers](workers): containers the code for an avatar which is given a game state and returns the avatar's action for that turn.
+* [Workers](workers): contains the code for an avatar which is given a game state and returns the avatar's action for that turn.
 * [The reverse proxy](reverse-proxy): nginx (behind an Ingress) which allows web browsers to connect to games to receive the game state.
 
 # Terminology
