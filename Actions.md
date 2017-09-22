@@ -1,4 +1,4 @@
-An action is a pair (avatar, location). The action is register onto the WorldMap by being appended to a cell.
+An action is a pair (avatar, location). The action is registered onto the WorldMap by being appended to a cell.
 
 The action is processed by calling the apply function.
 * if the action is legal it is applied
