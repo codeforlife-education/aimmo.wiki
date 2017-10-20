@@ -30,4 +30,4 @@ class Avatar(object):
 # Custom Games
 ### Check the following:
 **Prior to playing the game:**
-*
+* test
