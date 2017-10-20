@@ -1,3 +1,5 @@
+NOTES: Damage and Invulnerability pickup testing needs to be figured out. Running game with many avatars, them attacking each other?
+
 **Prerequisites**
 * Delete the database file in example_project/example_project/db.sqlite3.
 * First run the test using `./run.py` and then try `./run.py -k`.
@@ -36,6 +38,8 @@ class Avatar(object):
 * Ensure 'Generator' is set to "Open World". Save, watch.
 * A grid should show with an avatar moving around randomly.
 * The score location should move randomly from time to time (depending on settings).
+* Score of the avatar should increase as the avatar passes onto it.
 * Pickups (3 types) should spawn from time to time.
-   1. test
-   2. test2
+   1. Any of the types should disappear after an avatar passes through the same cell.
+   2. Health pickup (white with red cross) should restore the avatar's health (the hp text).
+   3. 
