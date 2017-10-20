@@ -31,7 +31,7 @@
   * [Game API](game-api)
 
 ***
-* [Testing](Testing)
+* [Automatic Testing](Automatic Testing)
 * [Deployment](deployment)
 ***
 **Info**
