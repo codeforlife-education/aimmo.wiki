@@ -2,6 +2,9 @@
 * Delete the database file in example_project/example_project/db.sqlite3.
 * First run the test using `./run.py` and then try `./run.py -k`.
 
+***
+
+
 # Level 1
 ### Check the following:
 
@@ -28,6 +31,8 @@ class Avatar(object):
         return MoveAction(random.choice(ALL_DIRECTIONS))
 ```
 
+***
+
 # Custom Games
 ### Check the following:
 **Prior to playing the game:**
@@ -47,7 +52,7 @@ class Avatar(object):
 ### Check the following:
 * Reprogram the game to your own behavior. Check everything is done as expected.
 
-_Notes: Damage and Invulnerability pickup testing needs to be figured out (Damage is red, but what is it's purpose. Running game with many avatars, them attacking each other?
+_Notes: Damage and Invulnerability pickup testing needs to be figured out (Damage is red, but what is it's purpose. Running game with many avatars, them attacking each other?_
 ***
 
 
