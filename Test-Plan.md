@@ -48,6 +48,8 @@ class Avatar(object):
    3. TODO: Other two pickups. 
 * Health of an avatar should be able to decrease. On 0, the avatar should respawn.
 
+***
+
 # Out of testing scope
 ### Check the following:
 * Reprogram the game to your own behavior. Check everything is done as expected.
