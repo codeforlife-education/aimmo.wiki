@@ -32,6 +32,7 @@
 
 ***
 * [Automatic Testing](Automatic-Testing)
+* [Manual Test Plan](Test-Plan)
 * [Deployment](deployment)
 ***
 **Info**
