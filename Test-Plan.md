@@ -42,4 +42,9 @@ class Avatar(object):
 * Pickups (3 types) should spawn from time to time.
    1. Any of the types should disappear after an avatar passes through the same cell.
    2. Health pickup (white with red cross) should restore the avatar's health (the hp text).
-   3. 
+   3. TODO: Other two pickups. 
+* Health of an avatar should be able to decrease. On 0, the avatar should respawn.
+
+# Out of testing scope
+### Check the following:
+* Reprogram the game to your own behavior. Check everything is done as expected.
