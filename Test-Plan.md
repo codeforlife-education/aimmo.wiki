@@ -1,5 +1,6 @@
 **Prerequisites**
 * Delete the database file in example_project/example_project/db.sqlite3.
+* First run the test using `./run.py` and then try `./run.py -k`.
 
 # Level 1
 ### Check the following:
