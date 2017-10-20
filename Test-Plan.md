@@ -1,8 +1,8 @@
-# Level 1
-### Check the following:
-
 **Prerequisites**
 * Delete the database file in example_project/example_project/db.sqlite3.
+
+# Level 1
+### Check the following:
 
 **Prior to playing the game:**
 * The level exists already. Check it by navigating to the Watch->Level.
@@ -27,3 +27,7 @@ class Avatar(object):
         return MoveAction(random.choice(ALL_DIRECTIONS))
 ```
 
+# Custom Games
+### Check the following:
+**Prior to playing the game:**
+*
