@@ -37,4 +37,4 @@ class Avatar(object):
 * A grid should show with an avatar moving around randomly.
 * The score location should move randomly from time to time (depending on settings).
 * Pickups (3 types) should spawn from time to time.
-* * test
+   1 test
