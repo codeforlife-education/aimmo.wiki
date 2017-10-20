@@ -30,4 +30,6 @@ class Avatar(object):
 # Custom Games
 ### Check the following:
 **Prior to playing the game:**
-* test
+* Ensure there are no custom games running (Watch menu).
+* Go to Program->Create a new game (/players/games/new). Select any name, select yourself in the 'Can Play' menu.
+* Ensure 'Generator' is set to "Open World".
