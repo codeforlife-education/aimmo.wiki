@@ -47,6 +47,7 @@ class Avatar(object):
 ### Check the following:
 * Reprogram the game to your own behavior. Check everything is done as expected.
 
-_Notes: Damage and Invulnerability pickup testing needs to be figured out (Damage is red, but what is it's purpose. Running game with many avatars, them attacking each other?_
+_Notes: Damage and Invulnerability pickup testing needs to be figured out (Damage is red, but what is it's purpose. Running game with many avatars, them attacking each other?
 ***
+
 
