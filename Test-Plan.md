@@ -17,11 +17,11 @@
 * Click the save button. Now go to Watch->Level1 via the menu (or press the Watch hotlink above the editor).
 * See the character moving. It should stop when it gets to red box at (2,0). 
 
-`class Avatar(object):
+```class Avatar(object):
     def handle_turn(self, world_view, events):
         from simulation.action import MoveAction
         from simulation.direction import ALL_DIRECTIONS
         import random
 
-        return MoveAction(random.choice(ALL_DIRECTIONS))`
+        return MoveAction(random.choice(ALL_DIRECTIONS))```
 
