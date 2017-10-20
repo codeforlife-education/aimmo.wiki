@@ -1,5 +1,3 @@
-NOTES: Damage and Invulnerability pickup testing needs to be figured out. Running game with many avatars, them attacking each other?
-
 **Prerequisites**
 * Delete the database file in example_project/example_project/db.sqlite3.
 * First run the test using `./run.py` and then try `./run.py -k`.
@@ -48,3 +46,7 @@ class Avatar(object):
 # Out of testing scope
 ### Check the following:
 * Reprogram the game to your own behavior. Check everything is done as expected.
+
+_Notes: Damage and Invulnerability pickup testing needs to be figured out (Damage is red, but what is it's purpose. Running game with many avatars, them attacking each other?_
+***
+
