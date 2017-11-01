@@ -47,7 +47,7 @@ class Avatar(object):
    2. Health pickup (white with red cross) should restore the avatar's health (the hp text).
    3. The other two pickups (blue: invulnerability, red: damage boost) should appear, but have no visible effect on the avatar yet.
 * Health of an avatar should be able to decrease. On 0, the avatar should respawn.
-
+* Follow the instructions on the main homepage to see how you can add multiple avatars to a game at the same time.
 ***
 
 # Out of testing scope
