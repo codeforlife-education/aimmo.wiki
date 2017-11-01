@@ -1,7 +1,7 @@
 **Prerequisites**
 * Delete the database file in example_project/example_project/db.sqlite3.
 * First run the test using `./run.py` and then try `./run.py -k`.
-
+* Make sure to open your terminal to see for any messages. Some exceptions are expected but keep note.
 ***
 
 
@@ -45,7 +45,7 @@ class Avatar(object):
 * Pickups (3 types) should spawn from time to time.
    1. Any of the types should disappear after an avatar passes through the same cell.
    2. Health pickup (white with red cross) should restore the avatar's health (the hp text).
-   3. TODO: Other two pickups. 
+   3. The other two pickups (blue: invulnerability, red: damage boost) should appear, but have no visible effect on the avatar yet.
 * Health of an avatar should be able to decrease. On 0, the avatar should respawn.
 
 ***
@@ -53,8 +53,4 @@ class Avatar(object):
 # Out of testing scope
 ### Check the following:
 * Reprogram the game to your own behavior. Check everything is done as expected.
-
-_Notes: Damage and Invulnerability pickup testing needs to be figured out (Damage is red, but what is it's purpose. Running game with many avatars, them attacking each other?_
 ***
-
-
