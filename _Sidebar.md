@@ -19,7 +19,7 @@
         * [Pickups](pickups)
   * Map generation
      * [Generators](generators)
-     * [Levels (txt, json)](Levels)
+     * [Levels (json)](Levels)
   * Misc
      * [State Provider](state-provider)
      * [Fog of War](fog-of-war) 
