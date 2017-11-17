@@ -23,6 +23,7 @@
   * Misc
      * [State Provider](state-provider)
      * [Fog of War](fog-of-war) 
+     * [Contribution Misc](Miscellaneous)
 * [Workers](workers)
 * [Reverse proxy](reverse-proxy)
 * [Django](django) 
