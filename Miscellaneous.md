@@ -1,4 +1,4 @@
-# Miscellaneous
+# Miscellaneous Contribution Information
 This section is about remarks that did not fit anywhere else in the wiki. Mainly to be used for _**contributors**_ to find generic information.
 
 ## Conventions
