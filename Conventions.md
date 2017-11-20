@@ -8,7 +8,7 @@ The internet seems be divided and PEP8 had some major changes when it comes to t
 
 ### Indentation on line breaks
 The indentation should be kept consistent by the use of **parenthesis** appropriately. Example:
-```
+```python
 if (cell.location != always_empty_location
         and random.random() < self.settings['OBSTACLE_RATIO']):
 ```
