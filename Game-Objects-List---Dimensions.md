@@ -1,5 +1,5 @@
 # Current Game Objects
-**Note: **in Blender units _(B)_ or Unity units _(U)_
+**Note:** in Blender units _(B)_ or Unity units _(U)_
 ## Characters
 ### Dee
 **Dimensions**
