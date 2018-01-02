@@ -1,4 +1,14 @@
-### Short
+## Game Components
+
+#### [Avatar](avatar)
+#### [Action](actions)
+#### [Map Generator](generators)
+#### [Pickups](pickups)
+#### [Turn Manager](turn-manager)
+#### [Worker Manager](worker-manager)
+#### [World Map](world-map)
+
+### In Short
 
 * Maintains game state
 * Simulates environment events
@@ -21,13 +31,3 @@ Once per turn it will:
 * Update the world with any other changes (eg move score squares).
 
 Files for the game are stored in `aimmo-game`.
-
-### Game Components
-
-#### * [Avatar](avatar)
-* [Action](actions)
-* [Map Generator](generators)
-* [Pickups](pickups)
-* [Turn Manager](turn-manager)
-* [Worker Manager](worker-manager)
-* [World Map](world-map)
