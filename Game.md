@@ -12,8 +12,8 @@ The game interacts with the rest of the components as follows:
 
 * It is created by [the game creator](game-creator).
 * It creates [workers](game-worker) and restarts them when a user changes their avatar's code.
-* It exposes an [API](game-api) to provide the workers with the code.
-* It fetches the game settings from [the UI](django).
+* It exposes an API to provide the workers with the code.
+* It fetches the game settings from [the UI](The-UI).
 
 Once per turn it will:
 * Inform all workers of the current game state and gets their actions.
