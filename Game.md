@@ -12,7 +12,7 @@ The game interacts with the rest of the components as follows:
 
 * It is created by [the game creator](game-creator).
 * It creates [workers](game-worker) and restarts them when a user changes their avatar's code.
-* It exposes an API to provide the workers with the code.
+* It exposes an [API](Game-api) to provide the workers with the code.
 * It fetches the game settings from [the UI](The-UI).
 
 Once per turn it will:
