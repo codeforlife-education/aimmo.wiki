@@ -14,4 +14,4 @@ Contains the code for an avatar which is given a game state and returns the avat
 ## Terminology
 **Avatar:** a user's in-game representation. A user can have up to one per game.
 
-**User:** a single person with an account.
+**Player:** a single person with an account.
