@@ -12,6 +12,6 @@ Responsible for creating games (one globally).
 Contains the code for an avatar which is given a game state and returns the avatar's action for that turn.
 
 ## Terminology
-**Avatar:** a user's in-game representation. A user can have up to one per game.
+**Avatar:** a player's in-game representation. A player can have up to one per game.
 
 **Player:** a single person with an account.
