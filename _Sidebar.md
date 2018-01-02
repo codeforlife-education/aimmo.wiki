@@ -1,6 +1,7 @@
 [Main Page](Home) 
 
 ***
+* [Architecture](Architecture)
 **Overview**
 * [Game Creator](game-creator)
 * [Game](Game)
