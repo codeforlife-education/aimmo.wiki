@@ -15,3 +15,55 @@ The `get_map` method builds the map gradually adding random obstacles until the 
 To ensure that the map is connected, we check that all the adjacent habitable cells can reach all the other cells. This strategy is guaranteed to work. We know that all the habitable cells are connected. Adding an obstacle can either disconnect the component in two or keep a connected component. If the component is disconnected by the new added cell, then we have the guarantee that the neighbors of the new added cell will not reach each other. Thus, we have only to check if neighbors can reach each other.
 
 To check that neighbors reach each other efficiently we use A* for path finding. The chosen [admissible heuristic](https://en.wikipedia.org/wiki/Admissible_heuristic) function is the Manhattan distance function. A detailed presentation of the algorithm and choosing heuristics can be found [here](http://theory.stanford.edu/~amitp/GameProgramming/Heuristics.html).
+
+#### Levels JSON
+We store our levels in `JSON` for the backend and `*.unity` scene files for the frontend. The below is a _**proposed**_ format that we think will cover all the situations we need for the level 1 milestone.
+
+```Javascript
+{
+  "id": 1,
+  // each level is set in one era only
+  "era": "less_flat"
+  "terrain": {
+    "width": 10,
+    "height": 10,
+  }
+  // we can figure out minX, minY, maxX, maxY and origin from these two corners.
+  "south_west_corner": {
+    "x": -2,
+    "y": -2,
+  },
+  "north_east_corner": {
+    "x": 2,
+    "y": 2,
+  },
+  // the spawn location of the player
+  "spawn_location": {
+    "x": 0,
+    "y": 1,
+  },
+  "obstacles": [
+    {
+      // the location here is the bottom left cell of the obstacle
+      "location": {
+        "x": 0,
+        "y": 1,
+      },
+      "width": 2,
+      "height": 1,
+      "type": "van",
+      "orientation": "east",
+    }
+  ],
+  "pickups": [
+    {
+      "type": "damage",
+      "value": 5,
+      "location": {
+        "x": 0,
+        "y": 1,
+      }
+    }
+  ]
+}
+```
