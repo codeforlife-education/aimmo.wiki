@@ -28,7 +28,6 @@
      * [Fog of War](fog-of-war) 
      * [Coding Conventions](Conventions)
 * [Workers](workers)
-* [Reverse proxy](reverse-proxy)
 * [Django](django) 
   * [Raphael-JS](raphael-js) 
   * [Unity](Unity)
