@@ -4,32 +4,6 @@
 * [Architecture](Architecture)
 * [Infrastructure](Infrastructure)
 
-**Overview**
-* [Game Creator](game-creator)
-* [Game](Game)
-  * Communication      
-     * [Flask Microservice](flask-microservice)
-     * [World State](world-state)
-  * Daemons
-     * [Worker Manager](worker-manager)
-     * [Turn Manager](turn-manager)
-  * Internals 
-     * [World Map](world-map)
-     * [Game Objects](game-objects)
-        * [Avatar](avatar)
-        * [Action](actions)
-        * [Pickups](pickups)
-  * Map generation
-     * [Generators](generators)
-     * [Levels (json)](Levels)
-  * Misc
-     * [State Provider](state-provider)
-     * [Coding Conventions](Conventions)
-* [Workers](workers)
-* [Django](django) 
-  * [Unity](Unity)
-  * [Game API](game-api)
-
 ***
 * [Automatic Testing](Automatic-Testing)
 * [Manual Test Plan](Test-Plan)
