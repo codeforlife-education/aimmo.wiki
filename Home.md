@@ -8,6 +8,9 @@ _Each of the components described below is detailed on the menu on the right-han
 ### [Architecture](architecture)
 ### [Infrastructure](infrastructure)
 
+***
+
+
 _After modifying major parts in the logic, you can document them in the Wiki! If a specific feature is not yet merged please specify the branch and pull request inside the Wiki page and reference the wiki page in the pull request._
 
 __Thank you for your work!__
