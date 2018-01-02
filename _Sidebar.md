@@ -25,7 +25,6 @@
      * [Levels (json)](Levels)
   * Misc
      * [State Provider](state-provider)
-     * [Fog of War](fog-of-war) 
      * [Coding Conventions](Conventions)
 * [Workers](workers)
 * [Django](django) 
