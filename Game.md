@@ -24,7 +24,7 @@ Files for the game are stored in `aimmo-game`.
 
 ### Game Components
 
-* [Avatar](avatar)
+#### * [Avatar](avatar)
 * [Action](actions)
 * [Map Generator](generators)
 * [Pickups](pickups)
