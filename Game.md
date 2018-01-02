@@ -21,13 +21,3 @@ Once per turn it will:
 * Update the world with any other changes (eg move score squares).
 
 Files for the game are stored in `aimmo-game`.
-
-### Internal architecture
-
-The entry point of the micro-service is service.py. The service coordinates several internal components and provides an interface for the [UI](ui) to communicate with it.  The service coordinates the following components:
-
-* [Flask Micro-service](Flask-Microservice) - exposes through Socket.IO (more details [here](Unity)) the world state visible by a client
-* [Worker Manager](Worker-Manager) - the room loop responsible for updating the user's code, user arrival and departure
-* [Turn Manager](Turn-Manager) - the game loop that pools each worker for an action to execute and the updates the game environment
-
-Worker Manager and Turn Manager are daemons that run in the back-ground asynchronously. The Flask Micro-service is exposed to the Django service through a reverse proxy(useful link [here](Google-Cloud)). The turn manger runs game loop much more frequently than the worker manager updates the room. (the current wait times are 0.5 sec. for turn manager and 10 sec. for worker manger).
