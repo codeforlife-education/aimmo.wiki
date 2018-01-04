@@ -1,4 +1,4 @@
-AI:MMO uses [Kubernetes][kubernetes] for development and deployment. We use one kubernetes cluster for all our games and game workers. In minikube we use one node (i.e. our virtual machine) for all the pods, services, replication controllers and ingress.
+AI:MMO uses [Kubernetes][kubernetes] for development and deployment. We use one kubernetes cluster for all our games and [game workers](Workers). In minikube we use one node (i.e. our virtual machine) for all the pods, services, replication controllers and ingress.
 
 ## Game creator
 
