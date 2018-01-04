@@ -8,7 +8,7 @@ There is one `aimmo-game-creator` replication controller which controls one `aim
 When a user creates a new game:
   1. `KubernetesWorkerManager` (inside `worker_manager.py`) creates the game **service** called `game-#{game_id}`
   2. The worker manager then also creates a **replication controller** for that game. 
-  3. That **replication controller** controls one game **pod** which runs the code inside of the `aimmo-game` module.
+  3. That **replication controller** controls one game **pod** which runs the code which is inside of the `aimmo-game` module.
 
 ## Games and Game Workers
 
@@ -16,7 +16,7 @@ Games are responsible for creating and removing `game-workers` (which run the pl
 
 ### Game <-> Game Worker Communication
 
-A `game` and it's `game-workers` communicate to each other via `http` requests using the in-cluster DNS. For example to access game-1 inside of the cluster, we can use the URL `http://game-1` which will resolve to the IP address of the game-1 service.
+A `game` and its `game-workers` communicate to each other via `http` requests using the in-cluster DNS. For example to access game-1 inside of the cluster, we can use the URL `http://game-1` which will resolve to the IP address of the game-1 service.
 
 ## Exposing game services via Ingress
 
