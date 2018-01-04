@@ -45,7 +45,7 @@ With these set of rules, the browser can open a WebSocket connection with `dev.a
 
 ### Updating Ingress
 
-When a game is created or removed, we update the ingress specification/rules which are then reloaded automatically. We use a HTTP PATCH request to the `aimmo-ingress` to do this. For example to expose a second in the specification above we can use this PATCH request:
+When a game is created or removed, we update the ingress specification/rules which are then reloaded automatically. We use a HTTP PATCH request to the `aimmo-ingress` to do this. For example to expose a second game in the specification above we can use this PATCH request:
 
 ```json
 [
