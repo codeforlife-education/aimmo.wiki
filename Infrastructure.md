@@ -1,5 +1,5 @@
 AI:MMO uses [Kubernetes][kubernetes] for development and deployment. We use one kubernetes cluster for all our games and [game workers](Workers).<br/> 
-Locally, we use [minikube][minikube]. We use one node (i.e. our virtual machine) for all the pods, services, replication controllers and ingress.
+Locally, we use [minikube][minikube]. We use one node (i.e. our virtual machine) for all the pods, services, [replication controllers][rep-controller] and ingress.
 
 ## Game creator
 
@@ -80,3 +80,4 @@ When a game is created or removed, we update the ingress specification/rules whi
 ```
 [kubernetes]: https://kubernetes.io/
 [minikube]: https://kubernetes.io/docs/getting-started-guides/minikube/
+[rep-controller]: https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/
