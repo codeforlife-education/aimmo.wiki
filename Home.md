@@ -8,7 +8,7 @@ _Each of the components described below is detailed on the menu on the right-han
 ### [Architecture](architecture)
 ### [Infrastructure](infrastructure)
 ### [Testing](testing)
-
+### [Deployment](deployment)
 ***
 
 
