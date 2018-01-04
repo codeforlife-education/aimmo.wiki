@@ -3,12 +3,9 @@
 ***
 * [Architecture](Architecture)
 * [Infrastructure](Infrastructure)
-
-***
-* [Automatic Testing](Automatic-Testing)
-* [Manual Test Plan](Test-Plan)
+* [Testing](testing)
 * [Deployment](deployment)
-***
-**Info**
+
+**Misc**
 * [Useful links](links)
 * [Google Cloud](Google-Cloud)
