@@ -6,7 +6,7 @@ Locally, we use [minikube][minikube]. We use one node (i.e. our virtual machine)
 There is one `aimmo-game-creator` replication controller which controls one `aimmo-game-creator` pod. This is created at the time the cluster is created.
 
 When a user creates a new game:
-  1. `KubernetesWorkerManager` (inside `worker_manager.py`) creates the game **service** called `game-#{game_id}`
+  1. `KubernetesWorkerManager` (inside `worker_manager.py` of `aimmo-game-creator`) creates the game **service** called `game-#{game_id}`
   2. The worker manager then also creates a **replication controller** for that game. 
   3. That **replication controller** controls one game **pod** which runs the code which is inside of the `aimmo-game` module.
 
