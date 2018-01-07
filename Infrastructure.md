@@ -41,7 +41,7 @@ The browser uses WebSockets to connect to a game and listen for updates. We use 
  ]
 ```
 
-With these set of rules, the browser can open a WebSocket connection with `dev.aimmo.codeforlife.education/game-1` in order to connect to game-1.
+With these set of rules, the game client (in our case the unity engine) can open a WebSocket connection with `dev.aimmo.codeforlife.education/game-1` in order to connect to game-1.
 
 ### Updating Ingress
 
