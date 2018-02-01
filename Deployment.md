@@ -1,3 +1,8 @@
+### One time nginx controller ingress setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Nginx-Controller-Ingress-Setup).
+
+***
+
+
 We use Travis for contiguous integration. The Travis CI is the first step in our integration pipeline. Each time a push is made Travis runs all our tests and sends the coverage reports for display to [coveralls.io](https://coveralls.io/). 
 
 Our package Django app `players` is deployed to [Pypi](https://pypi.python.org/pypi/aimmo) and we use [Versioneer](https://github.com/warner/python-versioneer) for package versioning.
@@ -13,7 +18,3 @@ Once the application is deployed to the Google Cloud, it needs to find the other
 ```python
 AIMMO_GAME_SERVER_LOCATION_FUNCTION = lambda game: ('http://staging.aimmo.codeforlife.education', "/game/%s/socket.io" % game)
 ```
-
-The Reverse Proxy that was deployed during the Travis build phase of the pipeline will provide a proxy pass for any request that arrives to an url `http://staging.aimmo.codeforlife.education/game/<id>/` to the specific pod of the Kubernetes Cluster. The pods are exposed to the cluster via services. For more networking and kubernates details please consult the [useful links page](links).
-
-_The aimmo-unity project is currently not integrated into this pipeline, but we plan using Google Cloud Storage to upload the new versions of the Unity WebGL deployment to the Google Cloud._
