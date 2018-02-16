@@ -11,7 +11,7 @@ To set up from scratch do the following:
 * Authenticate accordingly. You can read up on this [**here**](https://cloud.google.com/appengine/docs/standard/python/oauth/). Usually the following should work: `gcloud auth login`. This will open a web browser and will ask you to authenticate and give permissions to the google account. You should then (or only) run `gcloud auth application-default login` which will create the kubeconfig required for `kubectl` to work. 
 * Get credentials to the appropriate cluster you want to work on by doing the following command: `gcloud container clusters get-credentials [dev/staging/default]`
 * `kubectl apply -f` should now be used on the following files:
-    * `namespace.yaml`, `default-backend.yaml`, `configmap.yaml`, `tcp-services-configmap.yaml`, `udp-services-configmap.yaml`. 
+    * `namespace.yaml`, `default-backend-service.yaml`, `default-backend-deployment.yaml`, `configmap.yaml`, `tcp-services-configmap.yaml`, `udp-services-configmap.yaml`. 
 * Now install no RBAC roles by doing the same on `without-rbac.yaml`.
 * And finally GCE specific settings and patches:
     * Run `kubectl patch deployment -n ingress-nginx nginx-ingress-controller --type='json'` on `publish-service-patch.yaml`
