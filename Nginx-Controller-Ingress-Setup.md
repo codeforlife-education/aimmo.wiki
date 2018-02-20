@@ -22,7 +22,7 @@ To set up from scratch do the following:
 
 The load balancer IP needs to be static in order to be resolved to a single DNS address. The whole setup process won't have to be done again but for reference:
 * Go to **VPC Networks -> External IP addresses ** in the Google Cloud Platform UI and reserve a _**static**_ IP address with the name `[env]-aimmo-ingress`
-* In your appengine project, open the `ingress.yaml` file and make sure that the following complies:
+* In your appengine project, open the [`ingress.yaml`](https://github.com/ocadotechnology/codeforlife-deploy-appengine/blob/master/clusters_setup/ingress.yaml) file and make sure that the following complies:
     * In metadata:annotations `kubernetes.io/ingress.global-static-ip-name: [env]-aimmo-ingress` is set.
     * Ensure the spec:host entry is made for this domain in the ingress. For example `- host: default-aimmo.codeforlife.education`
 * Make a ANAME record in the DNS server to attatch it to that IP address that was reserved. Make sure this domain is `[env]-aimmo.codeforlife.education`.
@@ -31,7 +31,7 @@ The load balancer IP needs to be static in order to be resolved to a single DNS 
 # Securing the cluster with SSL.
 
 When settings the above DNS, you should generate/obtain appropriate CA, cert and key files. To now secure your domain you should:
-* In file `ingress.yaml` on the appengine project, the section _**spec:rules**_ should contain:
+* In file [`ingress.yaml`](https://github.com/ocadotechnology/codeforlife-deploy-appengine/blob/master/clusters_setup/ingress.yaml) on the appengine project, the section _**spec:rules**_ should contain:
 ```  
 tls:
   - hosts:
