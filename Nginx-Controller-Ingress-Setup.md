@@ -16,3 +16,26 @@ To set up from scratch do the following:
 * And finally GCE specific settings and patches:
     * Run `kubectl patch deployment -n ingress-nginx nginx-ingress-controller --type='json' --patch="$(curl https://raw.githubusercontent.com/kubernetes/ingress-nginx/master/deploy/publish-service-patch.yaml)"`.
     * `kubectl apply -f` on `service.yaml` and `patch-service-without-rbac.yaml`
+
+***
+# Reserving a static external IP address for a cluster
+
+The load balancer IP needs to be static in order to be resolved to a single DNS address. The whole setup process won't have to be done again but for reference:
+* Go to **VPC Networks -> External IP addresses ** in the Google Cloud Platform UI and reserve a _**static**_ IP address with the name `[env]-aimmo-ingress`
+* In the **Kubernetes Engine**, click on **Discovery & Load Balancing**, open the appropriate `aimmo-ingress` and set the following:
+    * In metadata:annotations set `kubernetes.io/ingress.global-static-ip-name: [env]-aimmo-ingress`
+* Ensure the spec:host entry is made for this domain in the ingress. For example `- host: default-aimmo.codeforlife.education`
+* Make a ANAME record in the DNS server to attatch it to that IP address that was reserved. Make sure this domain is `[env]-aimmo.codeforlife.education`.
+
+***
+# Securing the cluster with SSL.
+
+When settings the above DNS, you should generate/obtain appropriate CA, cert and key files. To now secure your domain you should:
+* In _**spec:rules**_ add:
+```  
+tls:
+  - hosts:
+    - [env]-aimmo.codeforlife.education
+    secretName: ssl-cert-secret
+```
+* In your terminal, go to the directory that contains the above mentioned files and use the following to generate the secret: `kubectl create secret tls foo-secret --key /tmp/tls.key --cert /tmp/tls.crt`. This will require correct authentication which is described above.
