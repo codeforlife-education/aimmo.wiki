@@ -1,4 +1,4 @@
-### One time nginx controller ingress setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Nginx-Controller-Ingress-Setup).
+### One time nginx controller ingress setup AND SSL setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Nginx-Controller-Ingress-Setup).
 
 ***
 
