@@ -1,5 +1,7 @@
 ### One time nginx controller ingress setup AND SSL setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Nginx-Controller-Ingress-Setup).
 
+### One time cluster monitoring setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Monitoring).
+
 ***
 
 
