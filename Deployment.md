@@ -2,7 +2,7 @@
 
 ### One time cluster monitoring setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Monitoring).
 
-### One time cluster monitoring setup instructions can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Grafana-Persistance).
+### One setup for persisting Grafana data across pod restarts can be found [**here**](https://github.com/ocadotechnology/aimmo/wiki/Grafana-Persistance).
 ***
 
 
