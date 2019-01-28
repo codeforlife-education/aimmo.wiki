@@ -12,7 +12,7 @@ Everything on our cluster is monitored via [Prometheus](https://prometheus.io/),
 
 ### Prometheus workflow
 
-Here is the official workflow for [Prometheus](https://prometheus.io/): ![Prometheus workflow & relationship diagram](prometheus4k8s.png) *[image source](https://itnext.io/kubernetes-monitoring-with-prometheus-in-15-minutes-8e54d1de2e13)*
+Here is the official workflow for [Prometheus](https://prometheus.io/): ![Prometheus workflow & relationship diagram](https://cdn-images-1.medium.com/max/1600/1*6KI8wlyWwLwPYgt_SP1CCA.png) *[image source](https://itnext.io/kubernetes-monitoring-with-prometheus-in-15-minutes-8e54d1de2e13)*
 
 In the above picture there are a number of different components. In short, [Prometheus](https://prometheus.io/) uses service monitors to scrape metrics from all services on the cluster and holds them for a set amount of time. The operator is built on a framework used to package and deploy applications to kubernetes clusters, more information on operators can be found [here](https://coreos.com/operators/), but it's not required to understand how [Prometheus](https://prometheus.io/) interacts with the cluster.
 
